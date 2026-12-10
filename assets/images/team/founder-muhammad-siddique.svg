@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" role="img" aria-label="In Loving Memory of Late Eng. Muhammad Siddique">
+  <defs>
+    <linearGradient id="mem-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132542" />
+      <stop offset="55%" stop-color="#0E1B32" />
+      <stop offset="100%" stop-color="#1A2C4A" />
+    </linearGradient>
+    <linearGradient id="mem-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7C878" />
+      <stop offset="100%" stop-color="#B4852B" />
+    </linearGradient>
+    <radialGradient id="mem-glow" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#D4AF5A" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0E1B32" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="460" fill="url(#mem-bg)" />
+  <rect width="400" height="460" fill="url(#mem-glow)" />
+  <!-- Subtle architectural frame lines -->
+  <rect x="20" y="20" width="360" height="420" rx="6" fill="none" stroke="url(#mem-gold)" stroke-width="1.2" opacity="0.55" />
+  <rect x="28" y="28" width="344" height="404" rx="4" fill="none" stroke="url(#mem-gold)" stroke-width="0.6" opacity="0.3" />
+  <!-- Dignified portrait crest & silhouette -->
+  <circle cx="200" cy="175" r="76" fill="#0B1629" stroke="url(#mem-gold)" stroke-width="1.8" opacity="0.9" />
+  <circle cx="200" cy="175" r="68" fill="none" stroke="url(#mem-gold)" stroke-width="0.7" stroke-dasharray="3 4" opacity="0.5" />
+  <!-- Classic tailored silhouette -->
+  <circle cx="200" cy="146" r="24" fill="url(#mem-gold)" opacity="0.88" />
+  <path d="M150 228 C154 192, 174 180, 200 180 C226 180, 246 192, 250 228 Z" fill="url(#mem-gold)" opacity="0.82" />
+  <!-- Memorial emblem divider -->
+  <line x1="120" y1="292" x2="280" y2="292" stroke="url(#mem-gold)" stroke-width="1" opacity="0.5" />
+  <polygon points="200,285 207,292 200,299 193,292" fill="url(#mem-gold)" />
+  <!-- Initials & Founder inscription -->
+  <text x="200" y="334" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="4" fill="url(#mem-gold)">M.S.</text>
+  <text x="200" y="366" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" letter-spacing="3" fill="#CBD5E1" opacity="0.85">FOUNDER · ARCHITECT OF LEGACY</text>
+  <text x="200" y="395" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#E7C878" opacity="0.8">Replace with archival portrait photo</text>
+</svg>

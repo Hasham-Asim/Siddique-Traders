@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0F213D" />
-  <rect x="6" y="6" width="52" height="52" rx="10" fill="none" stroke="#C99B3B" stroke-width="2" />
-  <text x="32" y="41" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#DFB85A">ST</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="64" height="64">
+  <path
+    d="M50 4 L89 19 L87 58 C86 73 70 86 50 96 C30 86 14 73 13 58 L11 19 Z"
+    fill="#0E2F2A"
+  />
+  <path
+    d="M50 10.5 L83 23.2 L81.2 57.5 C80.3 70 67 81.2 50 89.6 C33 81.2 19.7 70 18.8 57.5 L17 23.2 Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M23 27.5 L50 17 L77 27.5 L77 35.5 L50 25 L23 35.5 Z"
+    fill="#BA9344"
+  />
+  <path
+    d="M50 32 L75 42 L75 50 L50 41 L36 46.5 L36 49.5 L75 61 L75 72 L50 82 L25 72 L25 63.5 L50 73 L64 67.5 L64 64 L25 52.5 L25 42 Z"
+    fill="#0D2239"
+  />
 </svg>

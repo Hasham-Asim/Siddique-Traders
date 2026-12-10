@@ -1,15 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Siddique Traders Emblem">
-  <defs>
-    <linearGradient id="st-gold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#DFB85A" />
-      <stop offset="100%" stop-color="#B6862C" />
-    </linearGradient>
-  </defs>
-  <!-- Outer architectural shield -->
-  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0F213D" />
-  <rect x="8.5" y="8.5" width="47" height="47" rx="8.5" fill="none" stroke="url(#st-gold)" stroke-width="1.5" opacity="0.85" />
-  <!-- Monogram ST -->
-  <text x="32" y="40.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="1.5" fill="url(#st-gold)">ST</text>
-  <!-- Subtle keystone accent -->
-  <path d="M26 15.5 L32 11.5 L38 15.5" fill="none" stroke="url(#st-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Siddique Traders Shield Emblem">
+  <!-- Outer Shield Frame (Selected Concept C) -->
+  <path
+    d="M50 4 L89 19 L87 58 C86 73 70 86 50 96 C30 86 14 73 13 58 L11 19 Z"
+    fill="#0E2F2A"
+  />
+  <!-- Inner White Shield Field -->
+  <path
+    d="M50 10.5 L83 23.2 L81.2 57.5 C80.3 70 67 81.2 50 89.6 C33 81.2 19.7 70 18.8 57.5 L17 23.2 Z"
+    fill="#FFFFFF"
+  />
+  <!-- Gold Crown Chevron -->
+  <path
+    d="M23 27.5 L50 17 L77 27.5 L77 35.5 L50 25 L23 35.5 Z"
+    fill="#BA9344"
+  />
+  <!-- Geometric Navy S Monogram -->
+  <path
+    d="M50 32 L75 42 L75 50 L50 41 L36 46.5 L36 49.5 L75 61 L75 72 L50 82 L25 72 L25 63.5 L50 73 L64 67.5 L64 64 L25 52.5 L25 42 Z"
+    fill="#0D2239"
+  />
 </svg>
