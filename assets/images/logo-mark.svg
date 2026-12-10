@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Siddique Traders Emblem">
+  <defs>
+    <linearGradient id="st-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFB85A" />
+      <stop offset="100%" stop-color="#B6862C" />
+    </linearGradient>
+  </defs>
+  <!-- Outer architectural shield -->
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0F213D" />
+  <rect x="8.5" y="8.5" width="47" height="47" rx="8.5" fill="none" stroke="url(#st-gold)" stroke-width="1.5" opacity="0.85" />
+  <!-- Monogram ST -->
+  <text x="32" y="40.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="1.5" fill="url(#st-gold)">ST</text>
+  <!-- Subtle keystone accent -->
+  <path d="M26 15.5 L32 11.5 L38 15.5" fill="none" stroke="url(#st-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
