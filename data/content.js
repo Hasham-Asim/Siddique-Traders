@@ -249,7 +249,7 @@ window.SIDDIQUE_CONTENT = {
         photo: "assets/images/team/director-hasham-asim.svg",
         photoAlt: "Portrait placeholder of Hasham Asim, Director of Development",
         shortBio:
-          "AI/ML specialist, full-stack frontend & backend web app developer, Python engineer, and low-level to high-level C++ expert—driving intelligent automation and technical growth at Siddique Traders.",
+          "full-stack frontend & backend web app developer, Python engineer, and low-level to high-level C++ expert—driving intelligent automation and technical growth at Siddique Traders.",
         fullBio: [
           "As Director of Development, Hasham Asim leads technology strategy, AI/ML initiatives, software engineering, and modern commercial growth across Siddique Traders. He brings deep hands-on expertise across Artificial Intelligence & Machine Learning, Python engineering, and full-stack frontend and backend web application development.",
           "An expert in both low-level and high-level C++ alongside modern AI/ML, Python, and web architectures, he combines systems-level rigor with intelligent automation and practical business development to build fast, reliable digital solutions for partners and internal operations."
@@ -263,7 +263,6 @@ window.SIDDIQUE_CONTENT = {
           "Business development and digital infrastructure modernization"
         ],
         specialties: [
-          "AI / ML",
           "Full-Stack Web Apps",
           "Frontend & Backend",
           "Python Developer",
@@ -347,4 +346,158 @@ window.SIDDIQUE_CONTENT = {
       }
     ]
   },
+
+  services: {
+    eyebrow: "What We Do",
+    title: "Services & Commercial Solutions",
+    subtitle:
+      "Placeholder service categories below—easily customize these in data/content.js to showcase your exact product lines and offerings.",
+    items: [
+      {
+        icon: "package",
+        tag: "Core Trading",
+        title: "General Trading & Supplies",
+        description:
+          "Dependable sourcing and bulk distribution of commercial goods, consumables, and institutional supplies tailored to enterprise requirements."
+      },
+      {
+        icon: "cog",
+        tag: "Technical & Industrial",
+        title: "Industrial & Engineering Materials",
+        description:
+          "Specification-verified hardware, electrical, mechanical, and construction-grade materials sourced from vetted domestic and global manufacturers."
+      },
+      {
+        icon: "globe",
+        tag: "Cross-Border",
+        title: "Import & Export Facilitation",
+        description:
+          "End-to-end international trade coordination, supplier vetting, customs documentation support, and reliable cross-border fulfillment."
+      },
+      {
+        icon: "building",
+        tag: "B2B & Institutional",
+        title: "Corporate & Institutional Procurement",
+        description:
+          "Structured tender support, contract supply agreements, and scheduled replenishment programs for offices, factories, and institutions."
+      },
+      {
+        icon: "truck",
+        tag: "Fulfillment",
+        title: "Supply Chain & Logistics Coordination",
+        description:
+          "Streamlined warehousing, inventory staging, and timely regional dispatch designed to keep your operations moving without interruption."
+      },
+      {
+        icon: "shield",
+        tag: "Advisory",
+        title: "Custom Sourcing & Quality Assurance",
+        description:
+          "Bespoke vendor discovery, pre-dispatch quality checks, and transparent cost benchmarking for specialized project requirements."
+      }
+    ]
+  },
+
+  whyChooseUs: {
+    eyebrow: "The Siddique Traders Advantage",
+    title: "Why Partners Choose Us",
+    subtitle:
+      "Decades of relationship-driven trade backed by structured oversight and personal family commitment.",
+    points: [
+      {
+        icon: "award",
+        title: "Uncompromising Quality",
+        description:
+          "Every consignment is vetted against agreed specifications and reliable manufacturer standards before it reaches your doorstep."
+      },
+      {
+        icon: "handshake",
+        title: "Built on Trust",
+        description:
+          "Transparent pricing, honest timelines, and straightforward communication—values rooted in our founder's lifelong principles."
+      },
+      {
+        icon: "compass",
+        title: "Proven Experience",
+        description:
+          "Guided by engineering heritage and seasoned commercial leadership, we navigate complex sourcing challenges with calm expertise."
+      },
+      {
+        icon: "heart",
+        title: "Customer Satisfaction",
+        description:
+          "Responsive post-delivery support and dedicated account attention that turn first-time orders into multi-year partnerships."
+      }
+    ]
+  },
+
+  gallery: {
+    eyebrow: "Operations & Showcase",
+    title: "Gallery & Projects",
+    subtitle:
+      "A glimpse into our workspace, logistics standards, and commercial infrastructure. Click any image to view it in full detail.",
+    items: [
+      {
+        src: "assets/images/hero-corporate.jpg",
+        alt: "Modern corporate headquarters representing Siddique Traders' administrative hub",
+        title: "Corporate Headquarters",
+        category: "Infrastructure",
+        caption: "Modern architectural presence reflecting corporate stability and client hospitality."
+      },
+      {
+        src: "assets/images/about-heritage.jpg",
+        alt: "Executive planning room with engineering blueprints and material samples",
+        title: "Technical & Specification Review",
+        category: "Engineering Heritage",
+        caption: "Careful blueprint evaluation and material verification prior to procurement."
+      },
+      {
+        src: "assets/images/gallery-logistics.jpg",
+        alt: "International container port and cargo shipping logistics terminal at sunrise",
+        title: "Global Trade & Port Logistics",
+        category: "Import & Export",
+        caption: "Coordinated maritime and overland cargo channels connecting trusted suppliers."
+      },
+      {
+        src: "assets/images/gallery-warehouse.jpg",
+        alt: "Clean high-bay warehouse facility with organized palletized inventory",
+        title: "Warehousing & Quality Control",
+        category: "Fulfillment",
+        caption: "Clean, structured storage and staging for timely nationwide dispatch."
+      }
+    ]
+  },
+
+  contact: {
+    eyebrow: "Get in Touch",
+    title: "Let's Build a Lasting Partnership",
+    subtitle:
+      "Have a procurement inquiry, partnership proposal, or product request? Reach out to our leadership and commercial team directly.",
+    address: "Office Suite Placeholder, Main Commercial Boulevard, Lahore, Pakistan",
+    phone: "+92 300 0000000", // Update with your real office/business phone
+    phoneHref: "tel:+923000000000",
+    email: "info@siddiquetraders.example.com", // Update with your real business email
+    hours: "Monday – Saturday: 9:00 AM – 6:00 PM (PKT)",
+    // Optional: Paste a Google Maps Embed iframe URL below to show a live map.
+    // Leave as "" to display the clean stylized address card placeholder.
+    mapEmbedUrl: "",
+    mapDirectionsUrl: "https://maps.google.com/?q=Lahore,Pakistan",
+    // Optional: Add a Formspree/Web3Forms endpoint URL to send form submissions directly from a static site.
+    // Leave "" to use the built-in interactive confirmation & email-draft option.
+    formEndpoint: ""
+  },
+
+  whatsapp: {
+    enabled: true,
+    phoneNumber: "923000000000", // Digits only with country code (e.g. 923001234567)
+    defaultMessage: "Assalam-o-Alaikum! I would like to inquire about Siddique Traders' services.",
+    label: "Chat on WhatsApp"
+  },
+
+  social: [
+    { name: "LinkedIn", url: "https://www.linkedin.com/", icon: "linkedin" },
+    { name: "Facebook", url: "https://www.facebook.com/", icon: "facebook" },
+    { name: "Instagram", url: "https://www.instagram.com/", icon: "instagram" },
+    { name: "Email", url: "mailto:info@siddiquetraders.example.com", icon: "mail" }
+  ]
 };
