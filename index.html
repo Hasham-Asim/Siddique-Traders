@@ -323,6 +323,277 @@
         </div>
       </div>
     </section>
+
+    <!-- ====================================================================
+         5. WHY CHOOSE US SECTION
+         ==================================================================== -->
+    <section class="section why-section" id="why-choose-us" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-header center reveal">
+          <span class="section-eyebrow" id="why-eyebrow">The Siddique Traders Advantage</span>
+          <h2 class="section-title" id="why-title">Why Partners Choose Us</h2>
+          <p class="section-subtitle" id="why-subtitle"></p>
+        </header>
+
+        <div class="why-grid" id="why-grid">
+          <!-- Rendered from data/content.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. GALLERY / PROJECTS SECTION (WITH LIGHTBOX)
+         ==================================================================== -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-header center reveal">
+          <span class="section-eyebrow" id="gallery-eyebrow">Operations &amp; Showcase</span>
+          <h2 class="section-title" id="gallery-title">Gallery &amp; Projects</h2>
+          <p class="section-subtitle" id="gallery-subtitle"></p>
+        </header>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Rendered from data/content.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. CONTACT SECTION
+         ==================================================================== -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header center reveal">
+          <span class="section-eyebrow" id="contact-eyebrow">Get in Touch</span>
+          <h2 class="section-title" id="contact-title">Let's Build a Lasting Partnership</h2>
+          <p class="section-subtitle" id="contact-subtitle"></p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Contact Details + Map -->
+          <div class="contact-info-column reveal">
+            <div class="contact-card">
+              <h3>Office &amp; Direct Channels</h3>
+              <ul class="contact-details-list" id="contact-details-list">
+                <!-- Populated from data/content.js -->
+              </ul>
+            </div>
+
+            <div class="map-card" id="map-container">
+              <!-- Populated from data/content.js (iframe if mapEmbedUrl set, or styled placeholder) -->
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-column reveal reveal-delay">
+            <form class="contact-form" id="contact-form" novalidate>
+              <h3>Send Us a Message</h3>
+              <p class="form-helper">Share your inquiry and a member of our team will respond promptly.</p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="contact-phone">Phone Number <span aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="contact-phone"
+                    name="phone"
+                    placeholder="+92 300 0000000"
+                    required
+                    autocomplete="tel"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@company.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell us about the products, services, or partnership you are looking for..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold btn-full" id="contact-submit-btn">
+                  Send Inquiry
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m22 2-7 20-4-9-9-4Z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- ======================================================================
+       8. FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-brand-link" aria-label="Siddique Traders Back to Top">
+          <img
+            src="assets/images/logo-reversed.svg"
+            alt="Siddique Traders emblem"
+            class="brand-logo"
+            id="footer-logo"
+            width="44"
+            height="44"
+          />
+          <span class="brand-text">
+            <span class="brand-name" id="footer-company-name">Siddique Traders</span>
+            <span class="brand-sub" id="footer-company-tagline">Trust · Integrity · Legacy</span>
+          </span>
+        </a>
+        <p class="footer-description">
+          Founded by Late Eng. Muhammad Siddique. A family-stewarded trading and commercial solutions enterprise built on integrity and long-term trust.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#leadership">Our Leadership</a></li>
+          <li><a href="#services">Services &amp; Products</a></li>
+          <li><a href="#why-choose-us">Why Choose Us</a></li>
+          <li><a href="#gallery">Gallery &amp; Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-connect-col">
+        <h4>Connect With Us</h4>
+        <p class="footer-address" id="footer-address"></p>
+        <div class="social-links" id="footer-social">
+          <!-- Populated from data/content.js -->
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p id="footer-copyright">© 2026 Siddique Traders. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          Back to top ↑
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       LEADERSHIP PROFILE BIO MODAL
+       ====================================================================== -->
+  <div
+    class="modal-overlay"
+    id="profile-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-member-name"
+    hidden
+  >
+    <div class="modal-dialog profile-modal-dialog">
+      <button type="button" class="modal-close" id="profile-modal-close" aria-label="Close profile modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="profile-modal-body" id="profile-modal-body">
+        <!-- Populated dynamically by main.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       GALLERY LIGHTBOX MODAL
+       ====================================================================== -->
+  <div
+    class="modal-overlay lightbox-overlay"
+    id="gallery-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close lightbox-close" id="lightbox-close" aria-label="Close lightbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6" />
+        </svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightbox-image" />
+        <figcaption class="lightbox-caption">
+          <span class="lightbox-category" id="lightbox-category"></span>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       FLOATING WHATSAPP CHAT BUTTON
+       ====================================================================== -->
+  <a
+    href="#"
+    class="whatsapp-float"
+    id="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    title="Chat with Siddique Traders on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 29.05l6.82-1.79a12.76 12.76 0 0 0 6.09 1.54h.01c7.06 0 12.8-5.73 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05a12.71 12.71 0 0 0-9.06-3.75Zm7.46 18.18c-.31.88-1.82 1.68-2.52 1.79-.64.1-1.46.14-2.36-.15-.54-.17-1.24-.4-2.14-.79-3.77-1.63-6.23-5.43-6.42-5.68-.19-.25-1.53-2.04-1.53-3.89 0-1.85.97-2.76 1.31-3.13.34-.38.75-.47 1-.47h.72c.23 0 .54-.09.84.64.31.75 1.06 2.59 1.15 2.78.09.19.15.41.03.66-.12.25-.19.41-.37.63-.19.22-.39.49-.56.66-.19.19-.38.39-.16.77.22.38.98 1.61 2.1 2.61 1.44 1.29 2.66 1.69 3.04 1.88.38.19.6.16.82-.09.22-.25.94-1.1 1.19-1.47.25-.38.5-.31.84-.19.34.13 2.18 1.03 2.56 1.22.38.19.63.28.72.44.09.16.09.91-.22 1.79Z" />
+    </svg>
+    <span class="whatsapp-label">WhatsApp</span>
+  </a>
+
+  <!-- Editable Content First, Application Script Second -->
+  <script src="data/content.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
