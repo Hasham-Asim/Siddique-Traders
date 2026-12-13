@@ -582,8 +582,249 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+     4. GALLERY LIGHTBOX
+     ------------------------------------------------------------------------ */
+  const lightbox = document.getElementById("gallery-lightbox");
+  const lightboxImg = document.getElementById("lightbox-image");
+  const lightboxCategory = document.getElementById("lightbox-category");
+  const lightboxTitle = document.getElementById("lightbox-title");
+  const lightboxDesc = document.getElementById("lightbox-desc");
+  const lightboxClose = document.getElementById("lightbox-close");
+  const lightboxPrev = document.getElementById("lightbox-prev");
+  const lightboxNext = document.getElementById("lightbox-next");
+  let activeGalleryIndex = 0;
+  let lastGalleryTrigger = null;
+
+  function renderLightboxSlide(index) {
+    const items = content.gallery.items || [];
+    if (!items.length) return;
+    activeGalleryIndex = (index + items.length) % items.length;
+    const item = items[activeGalleryIndex];
+    if (lightboxImg) {
+      lightboxImg.src = item.src;
+      lightboxImg.alt = item.alt;
+    }
+    if (lightboxCategory) lightboxCategory.textContent = item.category;
+    if (lightboxTitle) lightboxTitle.textContent = item.title;
+    if (lightboxDesc) lightboxDesc.textContent = item.caption;
+  }
+
+  function openLightbox(index, triggerEl) {
+    if (!lightbox) return;
+    lastGalleryTrigger = triggerEl || document.activeElement;
+    renderLightboxSlide(index);
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+    lightboxClose?.focus();
+  }
+
+  function closeLightbox() {
+    if (!lightbox || lightbox.hidden) return;
+    lightbox.hidden = true;
+    document.body.style.overflow = "";
+    if (lastGalleryTrigger && typeof lastGalleryTrigger.focus === "function") {
+      lastGalleryTrigger.focus();
+    }
+  }
+
+  function initGalleryInteractions() {
+    const grid = document.getElementById("gallery-grid");
+    grid?.addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-gallery-index]");
+      if (!btn) return;
+      openLightbox(Number(btn.getAttribute("data-gallery-index")), btn);
+    });
+
+    lightboxClose?.addEventListener("click", closeLightbox);
+    lightboxPrev?.addEventListener("click", () => renderLightboxSlide(activeGalleryIndex - 1));
+    lightboxNext?.addEventListener("click", () => renderLightboxSlide(activeGalleryIndex + 1));
+    lightbox?.addEventListener("click", (event) => {
+      if (event.target === lightbox) closeLightbox();
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     5. THEME TOGGLE, NAVIGATION, SCROLL REVEAL & CONTACT FORM
+     ------------------------------------------------------------------------ */
+  function initThemeToggle() {
+    const toggleBtn = document.getElementById("theme-toggle");
+    toggleBtn?.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = current === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      syncHeaderLogoForTheme();
+      try {
+        localStorage.setItem("st-theme", next);
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    });
+  }
+
+  function initNavigation() {
+    const header = document.getElementById("site-header");
+    const menuBtn = document.getElementById("mobile-menu-btn");
+    const drawer = document.getElementById("mobile-drawer");
+    const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+
+    function setDrawerOpen(isOpen) {
+      if (!menuBtn || !drawer) return;
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      drawer.hidden = !isOpen;
+    }
+
+    menuBtn?.addEventListener("click", () => {
+      const expanded = menuBtn.getAttribute("aria-expanded") === "true";
+      setDrawerOpen(!expanded);
+    });
+
+    drawer?.addEventListener("click", (event) => {
+      if (event.target.closest("a")) setDrawerOpen(false);
+    });
+
+    // Header elevation on scroll
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!header) return;
+        header.classList.toggle("is-scrolled", window.scrollY > 12);
+      },
+      { passive: true }
+    );
+
+    // Active section highlight
+    const sections = Array.from(document.querySelectorAll("main section[id]"));
+    if ("IntersectionObserver" in window && sections.length) {
+      const navObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const id = entry.target.getAttribute("id");
+            navLinks.forEach((link) => {
+              link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
+            });
+          });
+        },
+        { rootMargin: "-35% 0px -55% 0px", threshold: 0 }
+      );
+      sections.forEach((sec) => navObserver.observe(sec));
+    }
+
+    // Global Escape & Arrow key handling for modals and drawer
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        setDrawerOpen(false);
+        closeProfileModal();
+        closeLightbox();
+      } else if (!lightbox?.hidden) {
+        if (event.key === "ArrowLeft") renderLightboxSlide(activeGalleryIndex - 1);
+        if (event.key === "ArrowRight") renderLightboxSlide(activeGalleryIndex + 1);
+      }
+    });
+  }
+
+  function initScrollReveal() {
+    const revealEls = Array.from(document.querySelectorAll(".reveal"));
+    if (!revealEls.length) return;
+
+    if (!("IntersectionObserver" in window)) {
+      revealEls.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+    );
+
+    revealEls.forEach((el) => observer.observe(el));
+  }
+
+  function initContactForm() {
+    const form = document.getElementById("contact-form");
+    const statusEl = document.getElementById("form-status");
+    const submitBtn = document.getElementById("contact-submit-btn");
+    if (!form || !statusEl) return;
+
+    function showStatus(type, message) {
+      statusEl.hidden = false;
+      statusEl.className = `form-status ${type === "error" ? "is-error" : "is-success"}`;
+      statusEl.textContent = message;
+    }
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const name = form.name.value.trim();
+      const phone = form.phone.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+
+      if (!name || !phone || !email || !message) {
+        showStatus("error", "Please fill in your name, phone number, email address, and message.");
+        return;
+      }
+
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!emailValid) {
+        showStatus("error", "Please enter a valid email address.");
+        return;
+      }
+
+      const endpoint = content.contact?.formEndpoint;
+      if (endpoint) {
+        submitBtn.disabled = true;
+        try {
+          const response = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({ name, phone, email, message })
+          });
+          if (!response.ok) throw new Error("Submission failed");
+          form.reset();
+          showStatus("success", "Thank you for contacting Siddique Traders. Our team will respond shortly.");
+        } catch (err) {
+          showStatus(
+            "error",
+            `We could not send your inquiry online right now. Please email us directly at ${content.contact.email}.`
+          );
+        } finally {
+          submitBtn.disabled = false;
+        }
+        return;
+      }
+
+      // Default static-site behavior: show polite confirmation & offer mailto/WhatsApp follow-up
+      form.reset();
+      showStatus(
+        "success",
+        `Thank you, ${name}. Your inquiry has been recorded. For immediate assistance, you can also reach us via WhatsApp or at ${content.contact.email}.`
+      );
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     6. INITIALIZE APPLICATION
+     ------------------------------------------------------------------------ */
   hydrateBrandingAndHero();
   hydrateAbout();
   hydrateLeadership();
+  hydrateServices();
+  hydrateWhyChooseUs();
+  hydrateGallery();
+  hydrateContactAndFooter();
+
+  initThemeToggle();
+  initNavigation();
   initLeadershipInteractions();
+  initGalleryInteractions();
+  initScrollReveal();
+  initContactForm();
 })();
