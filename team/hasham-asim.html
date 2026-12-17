@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasham Asim | Full-Stack Web, Python &amp; C++ Developer — Siddique Traders</title>
+  <meta name="description" content="Portfolio of Hasham Asim — Director of Development at Siddique Traders, Full-Stack Frontend & Backend Web App Developer, Python Developer, and Low-Level & High-Level C++ Expert." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Hasham Asim | Software Engineering Portfolio" />
+  <meta property="og:description" content="Frontend & Backend Web Applications, Python Engineering, Low-Level & High-Level C++ Systems, and Director of Development at Siddique Traders." />
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("st-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body data-member-id="hasham-asim">
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html#home" class="brand" aria-label="Siddique Traders Home">
+        <img src="../assets/images/logo-mark.svg" alt="Siddique Traders emblem" class="brand-logo" id="header-logo" width="42" height="42" />
+        <span class="brand-text">
+          <span class="brand-name" id="header-company-name">Siddique Traders</span>
+          <span class="brand-sub" id="header-company-tagline">Trust · Integrity · Legacy</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html#home" class="nav-link">Home</a></li>
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#leadership" class="nav-link is-active">Leadership</a></li>
+          <li><a href="../index.html#services" class="nav-link">Services</a></li>
+          <li><a href="../index.html#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark and light mode">
+          <span class="theme-icon theme-icon-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+        </button>
+        <a href="../index.html#contact" class="btn btn-gold btn-sm header-cta">Contact Us</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="../index.html#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="../index.html#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="../index.html#leadership" class="mobile-nav-link">Our Leadership</a></li>
+          <li><a href="../index.html#services" class="mobile-nav-link">Services</a></li>
+          <li><a href="../index.html#contact" class="mobile-nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="portfolio-hero" id="portfolio-hero"></section>
+    <section class="section">
+      <div class="container" id="portfolio-bio"></div>
+    </section>
+    <section class="section" style="background: var(--bg-surface-alt); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <header class="section-header"><span class="section-eyebrow">Engineering &amp; Strategy</span><h2 class="section-title" id="skills-heading">Core Expertise &amp; Capabilities</h2></header>
+        <div class="portfolio-skills-grid" id="portfolio-skills-grid"></div>
+      </div>
+    </section>
+    <section class="section" id="portfolio-work">
+      <div class="container">
+        <header class="section-header"><span class="section-eyebrow">Portfolio</span><h2 class="section-title" id="work-heading">Featured Focus &amp; Portfolio Highlights</h2></header>
+        <div class="portfolio-projects-grid" id="portfolio-projects-grid"></div>
+      </div>
+    </section>
+    <section class="section" style="background: var(--bg-surface-alt); border-top: 1px solid var(--border-subtle);">
+      <div class="container">
+        <header class="section-header"><span class="section-eyebrow">Siddique Traders Leadership</span><h2 class="section-title">Explore Other Leadership Portfolios</h2></header>
+        <div class="other-leaders-grid" id="other-leaders-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html#home" class="brand footer-brand-link">
+          <img src="../assets/images/logo-reversed.svg" alt="Siddique Traders emblem" class="brand-logo" id="footer-logo" width="44" height="44" />
+          <span class="brand-text">
+            <span class="brand-name" id="footer-company-name">Siddique Traders</span>
+            <span class="brand-sub" id="footer-company-tagline">Trust · Integrity · Legacy</span>
+          </span>
+        </a>
+        <p class="footer-description">Founded by Late Eng. Muhammad Siddique. A family-stewarded trading and commercial solutions enterprise.</p>
+      </div>
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#leadership">Our Leadership</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-connect-col">
+        <h4>Connect With Us</h4>
+        <p class="footer-address" id="footer-address"></p>
+        <div class="social-links" id="footer-social"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p id="footer-copyright">© 2026 Siddique Traders. All rights reserved.</p>
+        <a href="../index.html#leadership" class="back-to-top">← All Leadership</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 29.05l6.82-1.79a12.76 12.76 0 0 0 6.09 1.54h.01c7.06 0 12.8-5.73 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05a12.71 12.71 0 0 0-9.06-3.75Zm7.46 18.18c-.31.88-1.82 1.68-2.52 1.79-.64.1-1.46.14-2.36-.15-.54-.17-1.24-.4-2.14-.79-3.77-1.63-6.23-5.43-6.42-5.68-.19-.25-1.53-2.04-1.53-3.89 0-1.85.97-2.76 1.31-3.13.34-.38.75-.47 1-.47h.72c.23 0 .54-.09.84.64.31.75 1.06 2.59 1.15 2.78.09.19.15.41.03.66-.12.25-.19.41-.37.63-.19.22-.39.49-.56.66-.19.19-.38.39-.16.77.22.38.98 1.61 2.1 2.61 1.44 1.29 2.66 1.69 3.04 1.88.38.19.6.16.82-.09.22-.25.94-1.1 1.19-1.47.25-.38.5-.31.84-.19.34.13 2.18 1.03 2.56 1.22.38.19.63.28.72.44.09.16.09.91-.22 1.79Z"/></svg>
+    <span class="whatsapp-label">WhatsApp</span>
+  </a>
+
+  <script src="../data/content.js"></script>
+  <script src="../assets/js/portfolio.js"></script>
+</body>
+</html>
