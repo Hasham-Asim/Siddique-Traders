@@ -238,7 +238,7 @@ window.SIDDIQUE_CONTENT = {
             description: "Crafted capability profiles and partner communication materials across key commercial verticals."
           }
         ],
-        linkedin: "https://www.linkedin.com/",
+        linkedin: "https://www.linkedin.com/in/sumbul-asim-a0b16a33b",
         email: "sumbul@siddiquetraders.example.com"
       },
       {
@@ -249,7 +249,7 @@ window.SIDDIQUE_CONTENT = {
         photo: "assets/images/team/director-hasham-asim.svg",
         photoAlt: "Portrait placeholder of Hasham Asim, Director of Development",
         shortBio:
-          "full-stack frontend & backend web app developer, Python engineer, and low-level to high-level C++ expert—driving intelligent automation and technical growth at Siddique Traders.",
+          "AI/ML specialist, full-stack frontend & backend web app developer, Python engineer, and low-level to high-level C++ expert—driving intelligent automation and technical growth at Siddique Traders.",
         fullBio: [
           "As Director of Development, Hasham Asim leads technology strategy, AI/ML initiatives, software engineering, and modern commercial growth across Siddique Traders. He brings deep hands-on expertise across Artificial Intelligence & Machine Learning, Python engineering, and full-stack frontend and backend web application development.",
           "An expert in both low-level and high-level C++ alongside modern AI/ML, Python, and web architectures, he combines systems-level rigor with intelligent automation and practical business development to build fast, reliable digital solutions for partners and internal operations."
@@ -263,6 +263,7 @@ window.SIDDIQUE_CONTENT = {
           "Business development and digital infrastructure modernization"
         ],
         specialties: [
+          "AI / ML",
           "Full-Stack Web Apps",
           "Frontend & Backend",
           "Python Developer",
@@ -296,7 +297,7 @@ window.SIDDIQUE_CONTENT = {
             description: "Python-driven workflow automation, backend utilities, and structured reporting systems for fast operations."
           }
         ],
-        linkedin: "https://www.linkedin.com/",
+        linkedin: "https://www.linkedin.com/in/hasham-asim",
         email: "hasham@siddiquetraders.example.com"
       },
       {
@@ -341,7 +342,7 @@ window.SIDDIQUE_CONTENT = {
             description: "Coordinated planning across procurement, logistics, and client support teams."
           }
         ],
-        linkedin: "https://www.linkedin.com/",
+        linkedin: "https://www.linkedin.com/in/roushan-asim-a0bb07426",
         email: "roushan@siddiquetraders.example.com"
       }
     ]
