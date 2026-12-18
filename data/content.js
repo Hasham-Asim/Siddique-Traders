@@ -202,44 +202,278 @@ window.SIDDIQUE_CONTENT = {
         name: "Sumbul Asim",
         designation: "Director, Marketing & Public Relations",
         photo: "assets/images/team/director-sumbul-asim.svg",
-        photoAlt: "Portrait placeholder of Sumbul Asim, Director of Marketing and Public Relations",
+        photoAlt: "Portrait placeholder of Sumbul Asim, International Relations undergraduate and Director of Marketing & Public Relations",
         shortBio:
-          "Shaping Siddique Traders' brand voice, stakeholder communications, and public presence—ensuring our warmth, credibility, and client stories resonate across every channel.",
+          "International Relations undergraduate at Quaid-i-Azam University (CGPA 3.6/4.0) focused on diplomacy, public policy, and government relations—combining research, stakeholder engagement, and strategic communication.",
         fullBio: [
-          "As Director of Marketing & Public Relations, Sumbul Asim leads brand positioning, corporate communications, client outreach, and stakeholder engagement for Siddique Traders.",
-          "She brings clarity and warmth to how the company connects with partners, industry associations, and institutional clients—translating a proud family heritage into a modern, approachable corporate identity."
+          "Sumbul Asim is a BS International Relations undergraduate at Quaid-i-Azam University, Islamabad (Class of 2027, CGPA 3.6/4.0), with a strong academic and practical focus on diplomacy, public policy, international affairs, and government relations.",
+          "Alongside serving as Director of Marketing & Public Relations at Siddique Traders, she brings hands-on internship experience across Unilever Pakistan (HR, GR & PR research), the Department of International Relations at QAU in collaboration with the Human Rights Council of Pakistan, City News Network (24 News), HEAL Pakistan, and Miles to Pakistan."
         ],
-        quote: "Strong brands are built in the quiet consistency of how we listen and communicate.",
+        quote: "Effective diplomacy and public policy begin with rigorous research, empathetic listening, and clear communication.",
         highlights: [
-          "Brand identity, corporate communications, and PR strategy",
-          "Client relationship experience and partner engagement",
-          "Community and industry representation"
+          "BS International Relations, Quaid-i-Azam University (2023–2027 · CGPA 3.6/4.0)",
+          "Research, GR/PR & stakeholder engagement across Unilever Pakistan, QAU IR & 24 News",
+          "Published author in Minute Mirror & Q'fest 2025 PNA Honorable Mention",
+          "Movers Series SDG Fellow, ISPR & NUST Symposium attendee, and Miles to Pakistan Ambassador"
         ],
-        specialties: ["Marketing Strategy", "Public Relations", "Brand Positioning", "Stakeholder Engagement"],
-        skills: [
-          { title: "Brand Voice & Positioning", detail: "Communicating Siddique Traders' family-business warmth and corporate reliability to institutional clients." },
-          { title: "Public Relations & Outreach", detail: "Building enduring relationships with partners, chambers, media channels, and key accounts." },
-          { title: "Client Experience & Communications", detail: "Overseeing proposals, corporate presentations, and clear stakeholder messaging." }
-        ],
-        portfolioProjects: [
-          {
-            category: "Brand Strategy",
-            title: "Corporate Identity & Heritage Positioning",
-            description: "Unified messaging framework honoring the founder's legacy while presenting a contemporary corporate profile."
-          },
-          {
-            category: "Public Relations",
-            title: "Partner & Institutional Outreach",
-            description: "Structured relationship campaigns connecting Siddique Traders with B2B buyers and regional suppliers."
-          },
-          {
-            category: "Communications",
-            title: "Executive Presentations & Client Collateral",
-            description: "Crafted capability profiles and partner communication materials across key commercial verticals."
-          }
+        specialties: [
+          "Diplomacy & International Affairs",
+          "Public Policy Research",
+          "Government Relations",
+          "Stakeholder Engagement",
+          "Analytical Writing"
         ],
         linkedin: "https://www.linkedin.com/in/sumbul-asim-a0b16a33b",
-        email: "sumbul@siddiquetraders.example.com"
+        email: "sumbul.asim06@gmail.com",
+        personalPortfolio: {
+          location: "Islamabad, Pakistan",
+          phone: "+92 300-1770399",
+          phoneHref: "tel:+923001770399",
+          email: "sumbul.asim06@gmail.com",
+          university: "Quaid-i-Azam University, Islamabad",
+          degree: "BS International Relations",
+          cgpa: "3.6 / 4.0",
+          graduation: "2027",
+          cvUrl: "assets/docs/CV-Sumbul-Asim.pdf",
+          linkedin: "https://www.linkedin.com/in/sumbul-asim-a0b16a33b",
+          headline: "International Relations Undergraduate | Aspiring Diplomat | Policy Research & Government Relations Enthusiast",
+          intro:
+            "An International Relations undergraduate at Quaid-i-Azam University with a strong interest in diplomacy, public policy, international affairs, and government relations. Experienced in research, stakeholder engagement, strategic communication, and youth leadership.",
+          metrics: [
+            { value: "3.6 / 4.0", label: "CGPA · QAU Islamabad (2027)" },
+            { value: "5+", label: "Policy, Media & Corporate Roles" },
+            { value: "Published", label: "Minute Mirror Contributor" }
+          ],
+          aboutMe: {
+            eyebrow: "Personal Statement",
+            title: "Driven by Diplomacy, Policy Research & Principled Engagement",
+            paragraphs: [
+              "Pursuing a Bachelor of Science in International Relations at Quaid-i-Azam University, Islamabad, I am dedicated to understanding how diplomacy, public policy, and institutional governance shape regional and global cooperation.",
+              "Through academic research with QAU's Department of International Relations in collaboration with the Human Rights Council of Pakistan, and corporate government relations and stakeholder mapping at Unilever Pakistan, I have built a strong foundation in analytical writing, regulatory issue analysis, and strategic communication.",
+              "From reporting support at City News Network (24 News) and policy-centered assignments at HEAL Pakistan to youth outreach as a Miles to Pakistan Ambassador and Honorable Mention recognition in the Q'fest 2025 Pakistan National Assembly simulation, I remain committed to continuous learning, civic leadership, and impactful international affairs."
+            ],
+            pillars: [
+              {
+                icon: "globe",
+                title: "Diplomacy & Global Affairs",
+                description: "Grounded in IR theory, geopolitics, multilateral SDGs, and Pakistan's evolving strategic environment."
+              },
+              {
+                icon: "book",
+                title: "Policy & GR Research",
+                description: "Experienced in regulatory policy analysis, human rights research environments, and strategic recommendations."
+              },
+              {
+                icon: "users",
+                title: "Stakeholder Engagement",
+                description: "Hands-on experience in stakeholder mapping, community outreach, youth ambassadorship, and cross-team collaboration."
+              },
+              {
+                icon: "pen",
+                title: "Analytical & Editorial Voice",
+                description: "Published writer in Minute Mirror with newsroom editorial experience and parliamentary simulation honors."
+              }
+            ]
+          },
+          education: [
+            {
+              period: "2023 – 2027",
+              institution: "Quaid-i-Azam University",
+              location: "Islamabad, Pakistan",
+              credential: "BS International Relations",
+              grade: "CGPA: 3.6 / 4.0",
+              current: true,
+              notes: "Undergraduate coursework and departmental research focus in diplomacy, international politics, public policy, and human rights."
+            },
+            {
+              period: "2020 – 2023",
+              institution: "Punjab Group of Colleges",
+              location: "Rahim Yar Khan, Pakistan",
+              credential: "Intermediate – Pre-Medical",
+              grade: "87%",
+              current: false,
+              notes: "Completed higher secondary studies with strong academic standing and analytical discipline."
+            },
+            {
+              period: "2018 – 2020",
+              institution: "National Garrison Secondary School",
+              location: "Rahim Yar Khan, Pakistan",
+              credential: "Matriculation",
+              grade: "91.2%",
+              current: false,
+              notes: "Graduated with distinction and earned national-level linguistic recognition in IKLC."
+            }
+          ],
+          experience: [
+            {
+              organization: "Department of International Relations, Quaid-i-Azam University",
+              role: "Research Intern",
+              collaboration: "In collaboration with Human Rights Council of Pakistan",
+              period: "August 2026 – September 2026",
+              tag: "Academic Research",
+              bullets: [
+                "Completed a six-week academic research internship with the Department of International Relations.",
+                "Gained practical exposure to academic research practices and the departmental research environment."
+              ]
+            },
+            {
+              organization: "Unilever Pakistan",
+              role: "HR Intern",
+              collaboration: "Stakeholder, Community & Government Relations",
+              period: "July 2026 – August 2026",
+              tag: "Corporate & GR/PR",
+              bullets: [
+                "Conducted stakeholder mapping and supported community engagement initiatives.",
+                "Researched government relations (GR) and public relations (PR) strategies.",
+                "Analyzed local regulatory and policy issues affecting factory operations.",
+                "Prepared presentations and strategic recommendations for internal review."
+              ]
+            },
+            {
+              organization: "Miles to Pakistan",
+              role: "Ambassador",
+              collaboration: "Youth & Educational Outreach",
+              period: "August 2025 – March 2026",
+              tag: "Youth Leadership",
+              bullets: [
+                "Promoted educational and youth development initiatives among students.",
+                "Assisted in outreach and engagement activities.",
+                "Facilitated communication between participants and the organization."
+              ]
+            },
+            {
+              organization: "HEAL Pakistan",
+              role: "Remote Intern",
+              collaboration: "Civic & Policy Engagement",
+              period: "August 2025 – September 2025",
+              tag: "Policy & Civic",
+              bullets: [
+                "Participated in leadership and civic engagement webinars conducted by policymakers and public figures.",
+                "Completed analytical and opinion-based assignments on contemporary social and political issues.",
+                "Developed critical thinking, research, communication, and teamwork skills through collaborative activities."
+              ]
+            },
+            {
+              organization: "City News Network (24 News)",
+              role: "Intern",
+              collaboration: "Newsroom & Editorial Operations",
+              period: "July 2025 – August 2025",
+              tag: "Media & Journalism",
+              bullets: [
+                "Assisted with news gathering, reporting, fact-checking, and editorial support.",
+                "Gained practical experience in journalism and broadcast media operations."
+              ]
+            }
+          ],
+          leadershipDevelopment: [
+            {
+              badge: "International Program",
+              title: "Movers Series – Summer Sprint",
+              issuer: "Movers Program · Three-Week Learning Series",
+              description:
+                "Completed an international learning program covering UN Sustainable Development Goals (SDGs), climate action, biodiversity, leadership, entrepreneurship, storytelling, wellbeing for change makers, green jobs, and life below water."
+            },
+            {
+              badge: "Symposium",
+              title: "Strategic Policy & Global Affairs Symposium",
+              issuer: "ISPR & NUST University",
+              description:
+                "Attended the \"Evolving Global Order\" symposium examining Pakistan's strategic role in global affairs, geopolitics, diplomacy, and strategic policymaking."
+            },
+            {
+              badge: "Honorable Mention",
+              title: "Q'fest 2025 – Pakistan National Assembly Simulation",
+              issuer: "Quaidian Debating Literary Society (QDLS)",
+              description:
+                "Represented the institution in the Pakistan National Assembly (PNA) simulation and received an Honorable Mention for diplomacy, parliamentary debate, and performance."
+            },
+            {
+              badge: "Participation",
+              title: "TEDxQAU",
+              issuer: "Quaid-i-Azam University",
+              description:
+                "Certificate of Participation; actively engaged with speakers on innovation, leadership, and personal development."
+            },
+            {
+              badge: "Special Recognition",
+              title: "Talenta Core – \"Make Your Summer Recreational\"",
+              issuer: "Talenta Core · 5-Day Remote Workshop",
+              description:
+                "Earned special recognition for outstanding performance in Career Strategies and Professional Portfolio creation."
+            },
+            {
+              badge: "Award Winner",
+              title: "International Kangaroo Linguistic Competition (IKLC)",
+              issuer: "Creative Learning · 11th Grade",
+              description:
+                "Recognized at the student level for linguistic and verbal reasoning excellence and awarded the IKLC Special Ball Point Prize."
+            }
+          ],
+          publications: [
+            {
+              publisher: "Minute Mirror",
+              type: "Published Opinion & Analysis",
+              title: "Feminism Misunderstood: Debunking the Myths and Misconceptions",
+              excerpt:
+                "An analytical article examining common societal misconceptions surrounding feminism, distinguishing core principles of human dignity and equal opportunity from frequent misinterpretations in public discourse.",
+              articleUrl: "", // Placeholder: paste your published Minute Mirror article URL here when ready
+              placeholderNote: "Published article link placeholder — add your Minute Mirror URL in data/content.js"
+            }
+          ],
+          projects: [
+            {
+              category: "Digital Content & Web",
+              title: "WordPress Website Development",
+              highlights: [
+                "Designed seven websites using WordPress.",
+                "Created, structured, and organized clear website content.",
+                "Built practical digital content management and publishing capabilities."
+              ]
+            },
+            {
+              category: "Media & Campaigns",
+              title: "CampusCycle – Media & Marketing Team",
+              highlights: [
+                "Managed social media strategy and student audience engagement.",
+                "Created promotional content tailored for digital platforms.",
+                "Collaborated with cross-functional teams to increase initiative visibility."
+              ]
+            }
+          ],
+          skillsCategories: {
+            professional: [
+              "Policy Research",
+              "Stakeholder Engagement",
+              "Government Relations Research",
+              "Analytical Writing",
+              "Public Speaking",
+              "Presentation Design",
+              "Team Collaboration"
+            ],
+            digital: [
+              "Microsoft Word",
+              "Microsoft PowerPoint",
+              "Microsoft Excel",
+              "WordPress",
+              "Canva",
+              "Social Media Management"
+            ]
+          },
+          languages: [
+            { name: "English", level: "Advanced", percent: 92 },
+            { name: "Urdu", level: "Proficient", percent: 88 },
+            { name: "Punjabi", level: "Native", percent: 100 }
+          ],
+          interests: [
+            "International Relations",
+            "Public Policy",
+            "Diplomacy",
+            "Political Analysis",
+            "Research and Academic Writing",
+            "Youth Leadership",
+            "International Affairs"
+          ]
+        }
       },
       {
         id: "hasham-asim",
