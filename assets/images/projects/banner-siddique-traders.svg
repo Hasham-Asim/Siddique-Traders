@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Siddique Traders Website banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060d18"/>
+      <stop offset="100%" stop-color="#0e1f3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#bg)"/>
+  <rect x="44" y="42" width="186" height="32" rx="16" fill="#e0b95e" fill-opacity="0.14" stroke="#e0b95e" stroke-opacity="0.45"/>
+  <text x="137" y="63" text-anchor="middle" fill="#e0b95e" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">HTML · CSS · JAVASCRIPT</text>
+  <text x="44" y="148" fill="#ffffff" font-family="Georgia, serif" font-size="42" font-weight="700">Siddique Traders</text>
+  <text x="44" y="196" fill="#e0b95e" font-family="Georgia, serif" font-size="42" font-weight="700">Corporate Website</text>
+  <text x="44" y="242" fill="#cbd5e1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="16">Built on Trust, Integrity &amp; Legacy · Leadership Portfolios</text>
+  <text x="44" y="400" fill="#94a3b8" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13">github.com/hashamasim62/Siddique-Traders</text>
+</svg>

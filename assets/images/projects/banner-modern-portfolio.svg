@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Modern Portfolio Webpage banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060d18"/>
+      <stop offset="100%" stop-color="#152b4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#bg)"/>
+  <rect x="44" y="42" width="142" height="32" rx="16" fill="#e0b95e" fill-opacity="0.14" stroke="#e0b95e" stroke-opacity="0.45"/>
+  <text x="115" y="63" text-anchor="middle" fill="#e0b95e" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">HTML · CSS</text>
+  <text x="44" y="138" fill="#ffffff" font-family="Georgia, serif" font-size="40" font-weight="700">Modern Portfolio</text>
+  <text x="44" y="186" fill="#e0b95e" font-family="Georgia, serif" font-size="40" font-weight="700">Webpage</text>
+  <text x="44" y="228" fill="#cbd5e1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15">Pure HTML &amp; CSS single-page responsive portfolio</text>
+  <g transform="translate(460, 108)">
+    <rect width="290" height="205" rx="14" fill="#091528" stroke="#e0b95e" stroke-opacity="0.35"/>
+    <rect x="0" y="0" width="290" height="30" rx="14" fill="#152b4f"/>
+    <circle cx="18" cy="15" r="4" fill="#ef4444"/>
+    <circle cx="32" cy="15" r="4" fill="#f59e0b"/>
+    <circle cx="46" cy="15" r="4" fill="#10b981"/>
+    <rect x="24" y="54" width="120" height="14" rx="4" fill="#e0b95e"/>
+    <rect x="24" y="78" width="220" height="8" rx="4" fill="#cbd5e1" fill-opacity="0.4"/>
+    <rect x="24" y="94" width="180" height="8" rx="4" fill="#cbd5e1" fill-opacity="0.28"/>
+    <rect x="24" y="122" width="110" height="58" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#e0b95e" stroke-opacity="0.25"/>
+    <rect x="148" y="122" width="118" height="58" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#e0b95e" stroke-opacity="0.25"/>
+  </g>
+  <text x="44" y="400" fill="#94a3b8" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13">github.com/hashamasim62/Modern-Portfolio-Webpage</text>
+</svg>
