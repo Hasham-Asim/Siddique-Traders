@@ -269,3 +269,116 @@
   color: var(--text-secondary);
   margin: 0;
 }
+
+/* ==========================================================================
+   TECHNICAL SKILLS (CATEGORIZED)
+   ========================================================================== */
+.ha-skills-grid {
+  display: grid;
+  gap: 1.4rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 780px) {
+  .ha-skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ha-skill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.65rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.ha-skill-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(196, 145, 44, 0.45);
+  box-shadow: var(--shadow-md);
+}
+
+.ha-skill-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ha-skill-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--gold-tint);
+  color: var(--gold-dark);
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .ha-skill-icon {
+  color: var(--gold-light);
+}
+
+.ha-skill-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.ha-skill-card h3 {
+  font-size: 1.12rem;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.ha-skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.ha-skill-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed var(--border-subtle);
+  font-size: 0.93rem;
+  color: var(--text-primary);
+}
+
+.ha-skill-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ha-skill-level {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.58rem;
+  border-radius: 999px;
+  background: var(--gold-tint);
+  color: var(--gold-dark);
+  white-space: nowrap;
+}
+
+[data-theme="dark"] .ha-skill-level {
+  color: var(--gold-light);
+}
+
+.ha-skill-note {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
