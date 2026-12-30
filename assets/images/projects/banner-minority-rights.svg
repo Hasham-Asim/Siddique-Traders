@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Minority Rights Research Project banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060d18"/>
+      <stop offset="58%" stop-color="#0e1f3a"/>
+      <stop offset="100%" stop-color="#152b4f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="54%">
+      <stop offset="0%" stop-color="#e0b95e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e0b95e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#bg)"/>
+  <rect width="800" height="440" fill="url(#glow)"/>
+  <rect x="44" y="42" width="194" height="32" rx="16" fill="#e0b95e" fill-opacity="0.14" stroke="#e0b95e" stroke-opacity="0.45"/>
+  <text x="141" y="63" text-anchor="middle" fill="#e0b95e" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">RESEARCH · LEADERSHIP</text>
+  <text x="44" y="136" fill="#ffffff" font-family="Georgia, serif" font-size="38" font-weight="700">Minority Rights</text>
+  <text x="44" y="182" fill="#e0b95e" font-family="Georgia, serif" font-size="38" font-weight="700">Research Project</text>
+  <text x="44" y="224" fill="#cbd5e1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15">University group leadership, field research &amp; findings synthesis</text>
+  <g transform="translate(44, 262)" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="138" height="30" rx="8" fill="#e0b95e" fill-opacity="0.14" stroke="#e0b95e" stroke-opacity="0.4"/>
+    <text x="69" y="19" text-anchor="middle" fill="#edd085">Group Leadership</text>
+    <rect x="150" y="0" width="124" height="30" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="212" y="19" text-anchor="middle" fill="#f8fafc">Field Research</text>
+    <rect x="286" y="0" width="112" height="30" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="342" y="19" text-anchor="middle" fill="#f8fafc">Presentation</text>
+  </g>
+  <g transform="translate(534, 120)">
+    <rect width="222" height="202" rx="16" fill="#091528" stroke="#e0b95e" stroke-opacity="0.32"/>
+    <circle cx="111" cy="76" r="22" fill="none" stroke="#e0b95e" stroke-width="3"/>
+    <path d="M74 134 C74 112, 90 102, 111 102 C132 102, 148 112, 148 134" fill="none" stroke="#e0b95e" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="62" cy="88" r="14" fill="none" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="2.5"/>
+    <circle cx="160" cy="88" r="14" fill="none" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="2.5"/>
+    <text x="111" y="172" text-anchor="middle" fill="#cbd5e1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1">TEAM RESEARCH</text>
+  </g>
+  <text x="44" y="402" fill="#94a3b8" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13">Hasham Asim · FAST-NUCES Research Initiative</text>
+</svg>
