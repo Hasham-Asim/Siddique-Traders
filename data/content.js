@@ -650,6 +650,13 @@ window.SIDDIQUE_CONTENT = {
         title: "App Development",
         description:
           "Custom mobile application development for iOS and Android, focused on intuitive UI/UX, reliable performance, and scalable business workflows."
+      },
+      {
+        icon: "code",
+        tag: "Software & Web",
+        title: "Web Development",
+        description:
+          "Responsive business websites, web applications, and custom digital platforms built with modern technologies for speed, accessibility, and growth."
       }
     ]
   },
