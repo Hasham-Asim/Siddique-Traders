@@ -586,7 +586,7 @@ window.SIDDIQUE_CONTENT = {
     eyebrow: "What We Do",
     title: "Services & Commercial Solutions",
     subtitle:
-      "Placeholder service categories below—easily customize these in data/content.js to showcase your exact product lines and offerings.",
+      "Comprehensive offerings spanning core trading and industrial supply alongside creative design, video production, and custom web and mobile development.",
     items: [
       {
         icon: "package",
