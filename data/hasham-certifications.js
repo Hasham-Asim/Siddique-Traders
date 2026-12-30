@@ -140,6 +140,18 @@ window.HASHAM_CERTIFICATIONS = {
       thumbnail: "../assets/images/certificates/beacon-blaze-2024.jpg",
       skills: ["Event Participation", "Extracurricular Activities", "Personal Development"],
       category: "honors"
+    },
+    {
+      title: "Beacon Blaze 2024 – Winner \"Cricket Tournament\"",
+      organization: "Beaconhouse",
+      orgMonogram: "BH",
+      issueDate: "2024",
+      credentialId: "",
+      credentialUrl: "",
+      certificateFile: "../assets/images/certificates/beacon-blaze-2024-cricket-winner.jpg",
+      thumbnail: "../assets/images/certificates/beacon-blaze-2024-cricket-winner.jpg",
+      skills: ["Winner", "Teamwork", "Sports Achievement"],
+      category: "honors"
     }
   ]
 };
