@@ -65,6 +65,30 @@ window.HASHAM_CERTIFICATIONS = {
       thumbnail: "",
       skills: ["Discipline", "Consistency", "Perseverance"],
       category: "honors"
+    },
+    {
+      title: "Online 2021 World Taekwondo Asia Poomsae Open Championships",
+      organization: "World Taekwondo Asia",
+      orgMonogram: "WT",
+      issueDate: "July 3 – August 18, 2021",
+      credentialId: "",
+      credentialUrl: "",
+      certificateFile: "",
+      thumbnail: "",
+      skills: ["International Participation", "Color Belt Individual [M] – Under Junior", "Martial Arts"],
+      category: "honors"
+    },
+    {
+      title: "Beacon Blaze 2024 – Certificate of Participation",
+      organization: "Beaconhouse",
+      orgMonogram: "BH",
+      issueDate: "2024",
+      credentialId: "",
+      credentialUrl: "",
+      certificateFile: "",
+      thumbnail: "",
+      skills: ["Event Participation", "Extracurricular Activities", "Personal Development"],
+      category: "honors"
     }
   ]
 };
