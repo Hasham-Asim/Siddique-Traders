@@ -195,7 +195,12 @@
           `</div>`;
       } else {
         previewHtml =
-          `<img class="ha-cert-full-img" src="${escapeHtml(file)}" alt="${escapeHtml(title)} certificate" />` +
+          `<div class="ha-zoom-bar" role="group" aria-label="Image zoom controls">` +
+          `<button type="button" class="btn btn-sm" style="border: 1px solid var(--border-strong); color: var(--text-primary);" data-zoom-out aria-label="Zoom out">−</button>` +
+          `<button type="button" class="btn btn-sm" style="border: 1px solid var(--border-strong); color: var(--text-primary);" data-zoom-reset>100%</button>` +
+          `<button type="button" class="btn btn-sm" style="border: 1px solid var(--border-strong); color: var(--text-primary);" data-zoom-in aria-label="Zoom in">+</button>` +
+          `</div>` +
+          `<div class="ha-zoom-viewport"><img class="ha-cert-full-img" id="ha-zoom-img" src="${escapeHtml(file)}" alt="${escapeHtml(title)} certificate" /></div>` +
           `<div style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; justify-content: center;">` +
           `<a class="btn btn-gold btn-sm" href="${escapeHtml(file)}" target="_blank" rel="noopener noreferrer">Open Full-Size Image</a>` +
           (isSafeExternalUrl(url) ? `<a class="btn btn-sm" style="border: 1px solid var(--border-strong); color: var(--text-primary);" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Verify Credential</a>` : "") +
@@ -223,6 +228,28 @@
     const trigger = e.target.closest("[data-open-cert-v2]");
     if (trigger) {
       openModal(trigger);
+      return;
+    }
+
+    const zoomImg = document.getElementById("ha-zoom-img");
+    if (!zoomImg) return;
+    const current = Number(zoomImg.getAttribute("data-zoom") || "1");
+    const resetBtn = modal?.querySelector("[data-zoom-reset]");
+
+    if (e.target.closest("[data-zoom-in]")) {
+      const next = Math.min(2.5, +(current + 0.25).toFixed(2));
+      zoomImg.setAttribute("data-zoom", String(next));
+      zoomImg.style.transform = `scale(${next})`;
+      if (resetBtn) resetBtn.textContent = `${Math.round(next * 100)}%`;
+    } else if (e.target.closest("[data-zoom-out]")) {
+      const next = Math.max(0.75, +(current - 0.25).toFixed(2));
+      zoomImg.setAttribute("data-zoom", String(next));
+      zoomImg.style.transform = `scale(${next})`;
+      if (resetBtn) resetBtn.textContent = `${Math.round(next * 100)}%`;
+    } else if (e.target.closest("[data-zoom-reset]")) {
+      zoomImg.setAttribute("data-zoom", "1");
+      zoomImg.style.transform = "scale(1)";
+      if (resetBtn) resetBtn.textContent = "100%";
     }
   });
 
