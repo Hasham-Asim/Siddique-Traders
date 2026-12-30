@@ -29,7 +29,7 @@ window.HASHAM_CERTIFICATIONS = {
       credentialId: "7352081546HA",
       credentialUrl: "",
       certificateFile: "../assets/docs/certificates/saylor-cs205-building-with-ai.pdf",
-      thumbnail: "",
+      thumbnail: "../assets/images/certificates/saylor-cs205-certificate.jpg",
       skills: ["Artificial Intelligence", "48 Hours", "4.8 CEUs", "Grade: 94%"],
       category: "ai-ml"
     },
