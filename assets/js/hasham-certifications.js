@@ -65,12 +65,17 @@
 
     return `
       <article class="ha-cert-card-v2 reveal is-visible">
-        <div class="ha-cert-thumb">
+        <div
+          class="ha-cert-thumb ${hasThumb ? "has-image" : ""}"
+          ${hasThumb ? `role="button" tabindex="0" aria-label="View ${escapeHtml(cert.title)} certificate" data-open-cert-v2 data-cert-title="${escapeHtml(cert.title)}" data-cert-issuer="${escapeHtml(cert.organization)}" data-cert-date="${escapeHtml(cert.issueDate || "")}" data-cert-id="${escapeHtml(cert.credentialId || "")}" data-cert-url="${escapeHtml(hasUrl ? cert.credentialUrl : "")}" data-cert-file="${escapeHtml(cert.certificateFile || "")}"` : ""}
+        >
           ${hasThumb ? `<img src="${escapeHtml(cert.thumbnail)}" alt="${escapeHtml(cert.title)} certificate thumbnail" loading="lazy" />` : `<span class="ha-cert-org-mark" aria-hidden="true">${monogram}</span>`}
-          <span class="ha-cert-status-pill">${hasFile ? "File Available" : "Pending Upload"}</span>
         </div>
         <div class="ha-cert-body">
-          <span class="ha-cert-issuer">${escapeHtml(cert.organization)}</span>
+          <div class="ha-cert-meta-top">
+            <span class="ha-cert-issuer">${escapeHtml(cert.organization)}</span>
+            <span class="ha-cert-status-pill">${hasFile ? "File Available" : "Pending Upload"}</span>
+          </div>
           <h4>${escapeHtml(cert.title)}</h4>
           ${metaRows.length ? `<div class="ha-cert-meta">${metaRows.join("")}</div>` : ""}
           ${skillsHtml}
