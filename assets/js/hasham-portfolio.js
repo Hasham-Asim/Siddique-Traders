@@ -130,3 +130,42 @@
     });
   });
 })();
+
+// 3. Contact Form Validation & mailto Draft Composer
+(function () {
+  "use strict";
+
+  const form = document.getElementById("ha-contact-form");
+  const statusEl = document.getElementById("ha-form-status");
+  if (!form) return;
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = (form.querySelector("#ha-name")?.value || "").trim();
+    const email = (form.querySelector("#ha-email")?.value || "").trim();
+    const subject = (form.querySelector("#ha-subject")?.value || "").trim() || "Internship / Collaboration Inquiry";
+    const message = (form.querySelector("#ha-message")?.value || "").trim();
+
+    if (!name || !email || !message) {
+      if (statusEl) statusEl.textContent = "Please fill in your name, email address, and message.";
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      if (statusEl) statusEl.textContent = "Please enter a valid email address.";
+      return;
+    }
+
+    const body = `Hi Hasham,\n\n${message}\n\n— ${name}\n${email}`;
+    const mailtoUrl =
+      `mailto:hashamasim62@gmail.com` +
+      `?subject=${encodeURIComponent(subject)}` +
+      `&body=${encodeURIComponent(body)}`;
+
+    if (statusEl) {
+      statusEl.textContent = "Opening your email client with a pre-filled draft to hashamasim62@gmail.com...";
+    }
+    window.HASHAM_PORTFOLIO_UI?.showToast("Opening email draft to Hasham Asim...");
+    window.location.href = mailtoUrl;
+  });
+})();
