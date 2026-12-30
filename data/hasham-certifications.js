@@ -94,18 +94,6 @@ window.HASHAM_CERTIFICATIONS = {
       category: "python"
     },
     {
-      title: "C++ Programming Internship",
-      organization: "Arch Technologies",
-      orgMonogram: "AT",
-      issueDate: "",
-      credentialId: "",
-      credentialUrl: "",
-      certificateFile: "",
-      thumbnail: "",
-      skills: ["C++", "Object-Oriented Programming", "Software Fundamentals"],
-      category: "cpp-dev"
-    },
-    {
       title: "1st Dan Taekwondo Black Belt",
       organization: "Kukkiwon (World Taekwondo Headquarters)",
       orgMonogram: "KW",

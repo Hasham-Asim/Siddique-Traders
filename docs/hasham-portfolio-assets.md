@@ -7,12 +7,10 @@ The redesigned portfolio (`team/hasham-asim.html`) intentionally avoids inventin
 - **CV PDF:** Add `assets/docs/CV-Hasham-Asim.pdf` and set `data-cv-file="../assets/docs/CV-Hasham-Asim.pdf"` (or convert the CV buttons to `<a download>` links) in `team/hasham-asim.html`.
 - **Certificates:** Add verified PDFs/images in `assets/docs/` and set `data-cert-file` on the matching buttons for:
   - CodeAlpha — Python Programming Virtual Internship
-  - Arch Technologies — C++ Programming Internship
   - Kukkiwon — 1st Dan Taekwondo Black Belt (14 August 2023)
 
 ## 2. Dates & Credential IDs
 - CodeAlpha internship start/end dates and certificate credential ID
-- Arch Technologies internship start/end dates and certificate credential ID
 - Kukkiwon 1st Dan credential/certificate number (optional)
 
 ## 3. Projects (Links & Media)

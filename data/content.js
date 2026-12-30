@@ -486,12 +486,12 @@ window.SIDDIQUE_CONTENT = {
           "BS Artificial Intelligence undergraduate at FAST-NUCES (2025–2029), Python & C++ developer, and aspiring AI/ML engineer building practical software solutions.",
         fullBio: [
           "Hasham Asim is a Bachelor of Science in Artificial Intelligence (BSAI) undergraduate at FAST-NUCES, Chiniot-Faisalabad Campus (expected 2029), with hands-on experience in Python and C++ programming alongside a growing focus on AI/ML, software engineering, and cybersecurity.",
-          "Through virtual internships at CodeAlpha (Python) and Arch Technologies (C++), academic hardware and console projects, and research leadership, he focuses on building clean, practical technology solutions while contributing to Siddique Traders' digital development."
+          "Through his virtual internship at CodeAlpha (Python), academic hardware and C++ projects, and research leadership, he focuses on building clean, practical technology solutions while contributing to Siddique Traders' digital development."
         ],
         quote: "Continuous learning, clean fundamentals, and practical building turn curiosity into real engineering impact.",
         highlights: [
           "BS Artificial Intelligence undergraduate at FAST-NUCES, Chiniot-Faisalabad (2025–2029)",
-          "Completed Python Virtual Internship (CodeAlpha) and C++ Internship (Arch Technologies)",
+          "Completed Python Programming Virtual Internship at CodeAlpha",
           "Built practical Python, C++, and Arduino IoT projects",
           "Kukkiwon 1st Dan Taekwondo Black Belt (14 August 2023) & public speaker"
         ],
