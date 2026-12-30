@@ -95,8 +95,8 @@ window.SIDDIQUE_CONTENT = {
       designation: "Founder",
       memorialLabel: "In Loving Memory",
       yearsOrSublabel: "Visionary Engineer & Patriarch",
-      photo: "assets/images/team/founder-muhammad-siddique.svg",
-      photoAlt: "In loving memory portrait placeholder for Late Eng. Muhammad Siddique, Founder",
+      photo: "assets/images/team/founder-muhammad-siddique.jpg",
+      photoAlt: "In loving memory portrait of Late Eng. Muhammad Siddique, Founder",
       shortBio:
         "An accomplished engineer and visionary entrepreneur whose integrity, discipline, and compassion shaped the foundation of Siddique Traders. His principles continue to guide every decision we make.",
       fullBio: [
@@ -629,6 +629,20 @@ window.SIDDIQUE_CONTENT = {
         title: "Custom Sourcing & Quality Assurance",
         description:
           "Bespoke vendor discovery, pre-dispatch quality checks, and transparent cost benchmarking for specialized project requirements."
+      },
+      {
+        icon: "palette",
+        tag: "Creative & Branding",
+        title: "Graphic Designing",
+        description:
+          "Compelling brand identities, logos, marketing collateral, social media visuals, and print-ready designs crafted to elevate your business presence."
+      },
+      {
+        icon: "film",
+        tag: "Media Production",
+        title: "Video Editing",
+        description:
+          "Professional video post-production, promotional reels, corporate storytelling, color grading, and motion graphics tailored for digital platforms."
       }
     ]
   },
