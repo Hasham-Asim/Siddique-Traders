@@ -390,6 +390,148 @@
       </div>
     </section>
 
+    <!-- 5. Featured Projects -->
+    <section class="section ha-section-alt" id="projects" aria-labelledby="ha-projects-title">
+      <div class="container">
+        <header class="section-header center reveal">
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 class="section-title" id="ha-projects-title">Featured Projects</h2>
+          <p class="section-subtitle">Hands-on programming, hardware monitoring, and research leadership projects built during my studies and internships.</p>
+        </header>
+
+        <div class="ha-filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="ha-filter-btn is-active" data-filter="all" aria-pressed="true">All (5)</button>
+          <button type="button" class="ha-filter-btn" data-filter="python" aria-pressed="false">Python</button>
+          <button type="button" class="ha-filter-btn" data-filter="cpp" aria-pressed="false">C++</button>
+          <button type="button" class="ha-filter-btn" data-filter="hardware" aria-pressed="false">Arduino / IoT</button>
+          <button type="button" class="ha-filter-btn" data-filter="research" aria-pressed="false">Research</button>
+        </div>
+
+        <div class="ha-projects-grid">
+          <article class="ha-project-card reveal" data-category="python">
+            <div class="ha-project-visual">
+              <span class="ha-project-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 8h6M9 12h4"/></svg>
+              </span>
+              <span class="ha-project-category">Python</span>
+            </div>
+            <div class="ha-project-body">
+              <h3>Hangman Game</h3>
+              <p>A console-based word-guessing game written in Python demonstrating loops, conditionals, string handling, and user input validation.</p>
+              <div class="ha-chip-row">
+                <span class="ha-chip">Python</span>
+                <span class="ha-chip">Control Flow</span>
+                <span class="ha-chip">Console App</span>
+              </div>
+              <div class="ha-project-links">
+                <a class="ha-project-link" href="https://github.com/hashamasim62" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+                  GitHub Profile
+                </a>
+                <span class="ha-pending-label">Repo link &amp; screenshot pending</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="ha-project-card reveal reveal-delay" data-category="python">
+            <div class="ha-project-visual">
+              <span class="ha-project-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              </span>
+              <span class="ha-project-category">Python</span>
+            </div>
+            <div class="ha-project-body">
+              <h3>Stock Portfolio Tracker</h3>
+              <p>A Python application for tracking stock holdings and calculating portfolio totals using structured data handling and clean CLI output.</p>
+              <div class="ha-chip-row">
+                <span class="ha-chip">Python</span>
+                <span class="ha-chip">File Handling</span>
+                <span class="ha-chip">Data Tracking</span>
+              </div>
+              <div class="ha-project-links">
+                <a class="ha-project-link" href="https://github.com/hashamasim62" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+                  GitHub Profile
+                </a>
+                <span class="ha-pending-label">Repo link &amp; screenshot pending</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="ha-project-card reveal" data-category="hardware">
+            <div class="ha-project-visual">
+              <span class="ha-project-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22V12"/><path d="M12 12C12 7 7 4 3 4c0 4 3 8 9 8z"/><path d="M12 12c0-5 5-8 9-8 0 4-3 8-9 8z"/></svg>
+              </span>
+              <span class="ha-project-category">Arduino / IoT</span>
+            </div>
+            <div class="ha-project-body">
+              <h3>Smart Agriculture Soil Moisture Monitoring System</h3>
+              <p>An Arduino-based monitoring system built to read soil moisture levels and support informed watering decisions for agricultural use.</p>
+              <div class="ha-chip-row">
+                <span class="ha-chip">Arduino</span>
+                <span class="ha-chip">Sensors</span>
+                <span class="ha-chip">Embedded Systems</span>
+              </div>
+              <div class="ha-project-links">
+                <span class="ha-pending-label">Photos &amp; documentation pending</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="ha-project-card reveal reveal-delay" data-category="cpp">
+            <div class="ha-project-visual">
+              <span class="ha-project-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><polyline points="7 9 10 12 7 15"/><line x1="12" y1="15" x2="17" y2="15"/></svg>
+              </span>
+              <span class="ha-project-category">C++</span>
+            </div>
+            <div class="ha-project-body">
+              <h3>Quiz Master</h3>
+              <p>A console-based C++ quiz application applying object-oriented programming concepts, interactive question flows, and score tracking.</p>
+              <div class="ha-chip-row">
+                <span class="ha-chip">C++</span>
+                <span class="ha-chip">OOP</span>
+                <span class="ha-chip">Console App</span>
+              </div>
+              <div class="ha-project-links">
+                <a class="ha-project-link" href="https://github.com/hashamasim62" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+                  GitHub Profile
+                </a>
+                <span class="ha-pending-label">Repo link &amp; screenshot pending</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="ha-project-card reveal" data-category="research">
+            <div class="ha-project-visual">
+              <span class="ha-project-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <span class="ha-project-category">Research</span>
+            </div>
+            <div class="ha-project-body">
+              <h3>Minority Rights Research Project</h3>
+              <p>Served as group leader for a university research project involving team coordination, field research, and structured presentation of findings.</p>
+              <div class="ha-chip-row">
+                <span class="ha-chip">Group Leadership</span>
+                <span class="ha-chip">Field Research</span>
+                <span class="ha-chip">Presentation</span>
+              </div>
+              <div class="ha-project-links">
+                <span class="ha-pending-label">Report PDF / summary link pending</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="ha-missing-note reveal">
+          <strong>Missing assets to add:</strong> Individual GitHub repository URLs, project screenshots, and live demo links (if any) once published.
+        </p>
+      </div>
+    </section>
+
     <!-- __NEXT_SECTIONS__ -->
   </main>
 </body>
