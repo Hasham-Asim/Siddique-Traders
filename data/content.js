@@ -481,58 +481,62 @@ window.SIDDIQUE_CONTENT = {
         name: "Hasham Asim",
         designation: "Director, Development",
         photo: "assets/images/team/director-hasham-asim.svg",
-        photoAlt: "Portrait placeholder of Hasham Asim, Director of Development",
+        photoAlt: "Portrait placeholder of Hasham Asim, BS Artificial Intelligence Student",
         shortBio:
-          "AI/ML specialist, full-stack frontend & backend web app developer, Python engineer, and low-level to high-level C++ expert—driving intelligent automation and technical growth at Siddique Traders.",
+          "BS Artificial Intelligence undergraduate at FAST-NUCES (2025–2029), Python & C++ developer, and aspiring AI/ML engineer building practical software solutions.",
         fullBio: [
-          "As Director of Development, Hasham Asim leads technology strategy, AI/ML initiatives, software engineering, and modern commercial growth across Siddique Traders. He brings deep hands-on expertise across Artificial Intelligence & Machine Learning, Python engineering, and full-stack frontend and backend web application development.",
-          "An expert in both low-level and high-level C++ alongside modern AI/ML, Python, and web architectures, he combines systems-level rigor with intelligent automation and practical business development to build fast, reliable digital solutions for partners and internal operations."
+          "Hasham Asim is a Bachelor of Science in Artificial Intelligence (BSAI) undergraduate at FAST-NUCES, Chiniot-Faisalabad Campus (expected 2029), with hands-on experience in Python and C++ programming alongside a growing focus on AI/ML, software engineering, and cybersecurity.",
+          "Through virtual internships at CodeAlpha (Python) and Arch Technologies (C++), academic hardware and console projects, and research leadership, he focuses on building clean, practical technology solutions while contributing to Siddique Traders' digital development."
         ],
-        quote: "Great systems—from AI/ML pipelines and low-level C++ engines to full-stack web apps—are built on clean architecture and reliability.",
+        quote: "Continuous learning, clean fundamentals, and practical building turn curiosity into real engineering impact.",
         highlights: [
-          "AI & Machine Learning (AI/ML) modeling, pipelines, and intelligent automation",
-          "Full-stack web application development (frontend & backend)",
-          "Python engineering, data workflows, and backend services",
-          "Low-level & high-level C++ systems and application expertise",
-          "Business development and digital infrastructure modernization"
+          "BS Artificial Intelligence undergraduate at FAST-NUCES, Chiniot-Faisalabad (2025–2029)",
+          "Completed Python Virtual Internship (CodeAlpha) and C++ Internship (Arch Technologies)",
+          "Built practical Python, C++, and Arduino IoT projects",
+          "Kukkiwon 1st Dan Taekwondo Black Belt (14 August 2023) & public speaker"
         ],
         specialties: [
-          "AI / ML",
-          "Full-Stack Web Apps",
-          "Frontend & Backend",
-          "Python Developer",
-          "Low-Level & High-Level C++"
+          "Python",
+          "C++ & OOP",
+          "AI / ML Fundamentals",
+          "Software Development",
+          "Problem Solving"
         ],
         skills: [
-          { title: "AI & Machine Learning (AI/ML)", detail: "Designing machine learning workflows, predictive analytics, and intelligent automation powered by Python and modern ML frameworks." },
-          { title: "Frontend & Backend Web Development", detail: "Architecting responsive user interfaces, REST/API services, databases, and production web applications." },
-          { title: "Python Engineering & Data Pipelines", detail: "Building backend services, AI/ML tooling, data processing scripts, and scalable workflow automation." },
-          { title: "Low-Level & High-Level C++", detail: "Deep proficiency in memory-safe systems programming, performance-critical algorithms, and modern C++ architecture." }
+          { title: "Programming (Python & C++)", detail: "Writing structured programs using Python, C++, file handling, and object-oriented programming concepts." },
+          { title: "AI & Machine Learning Fundamentals", detail: "Building a strong foundation in Artificial Intelligence and Machine Learning concepts as part of BSAI studies." },
+          { title: "Software Development & Git", detail: "Version control with Git and GitHub, modular problem solving, and practical application development." },
+          { title: "Leadership & Communication", detail: "Research project leadership, TED-style public speaking, and disciplined martial arts training." }
         ],
         portfolioProjects: [
           {
-            category: "AI / Machine Learning",
-            title: "Applied AI & ML Systems",
-            description: "Developing intelligent data pipelines, predictive models, and practical machine learning solutions."
+            category: "Python",
+            title: "Hangman Game",
+            description: "Interactive console-based word-guessing game built in Python demonstrating loops, conditionals, and string handling."
           },
           {
-            category: "Full-Stack Web",
-            title: "End-to-End Web Applications",
-            description: "Designed and engineered modern frontend interfaces paired with resilient backend APIs and data models."
+            category: "Python",
+            title: "Stock Portfolio Tracker",
+            description: "Python utility for tracking stock holdings and calculating portfolio totals with structured data handling."
           },
           {
-            category: "Systems & C++",
-            title: "Low-Level & High-Level C++ Solutions",
-            description: "High-performance, resource-efficient modules leveraging modern C++ idioms, memory management, and systems architecture."
+            category: "Arduino / IoT",
+            title: "Smart Agriculture Soil Moisture Monitoring",
+            description: "Arduino-based soil moisture monitoring system designed to observe moisture levels for smarter agricultural watering."
           },
           {
-            category: "Python Engineering",
-            title: "Automation & Backend Tooling",
-            description: "Python-driven workflow automation, backend utilities, and structured reporting systems for fast operations."
+            category: "C++",
+            title: "Quiz Master",
+            description: "Console-based C++ quiz application applying object-oriented programming, user interaction, and score tracking."
+          },
+          {
+            category: "Research",
+            title: "Minority Rights Research Project",
+            description: "Led a group research initiative combining team coordination and field research on minority rights."
           }
         ],
         linkedin: "https://www.linkedin.com/in/hasham-asim",
-        email: "hasham@siddiquetraders.example.com"
+        email: "hashamasim62@gmail.com"
       },
       {
         id: "roushan-asim",
