@@ -686,3 +686,182 @@
   color: var(--text-muted);
   font-style: italic;
 }
+
+/* ==========================================================================
+   CERTIFICATIONS & CERTIFICATE VIEWER MODAL
+   ========================================================================== */
+.ha-certs-grid {
+  display: grid;
+  gap: 1.4rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 720px) {
+  .ha-certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .ha-certs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ha-cert-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.55rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.ha-cert-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(196, 145, 44, 0.5);
+  box-shadow: var(--shadow-md);
+}
+
+.ha-cert-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.ha-cert-issuer {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+}
+
+[data-theme="dark"] .ha-cert-issuer {
+  color: var(--gold-light);
+}
+
+.ha-cert-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  font-weight: 700;
+  line-height: 1.22;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.ha-cert-meta {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.ha-cert-meta strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.ha-cert-actions {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Modal */
+.ha-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(6, 13, 24, 0.74);
+  backdrop-filter: blur(4px);
+}
+
+.ha-modal[hidden] {
+  display: none;
+}
+
+.ha-modal-dialog {
+  width: 100%;
+  max-width: 620px;
+  background: var(--bg-surface);
+  border: 1px solid rgba(196, 145, 44, 0.4);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.ha-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.2rem 1.5rem;
+  background: var(--bg-navy);
+  color: #ffffff;
+}
+
+.ha-modal-header h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  margin: 0;
+  color: #ffffff;
+}
+
+.ha-modal-close {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #ffffff;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ha-modal-close:hover {
+  border-color: var(--gold-light);
+  color: var(--gold-light);
+}
+
+.ha-modal-body {
+  padding: 1.5rem;
+  overflow-y: auto;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.ha-cert-preview-box {
+  margin-top: 1rem;
+  padding: 1.35rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-alt);
+  border: 1px dashed var(--border-strong);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.ha-cert-preview-box code {
+  font-size: 0.82rem;
+  padding: 0.12rem 0.38rem;
+  border-radius: 4px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
