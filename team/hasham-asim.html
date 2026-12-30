@@ -337,11 +337,12 @@
               <button
                 type="button"
                 class="btn btn-gold btn-sm"
-                data-open-cert
+                data-open-cert-v2
                 data-cert-title="Python Programming Virtual Internship"
                 data-cert-issuer="CodeAlpha"
-                data-cert-date="Pending verified date"
-                data-cert-id="Pending credential ID"
+                data-cert-date=""
+                data-cert-id=""
+                data-cert-url=""
                 data-cert-file=""
               >
                 View Certificate
@@ -371,11 +372,12 @@
               <button
                 type="button"
                 class="btn btn-gold btn-sm"
-                data-open-cert
+                data-open-cert-v2
                 data-cert-title="C++ Programming Internship"
                 data-cert-issuer="Arch Technologies"
-                data-cert-date="Pending verified date"
-                data-cert-id="Pending credential ID"
+                data-cert-date=""
+                data-cert-id=""
+                data-cert-url=""
                 data-cert-file=""
               >
                 View Certificate
@@ -532,94 +534,25 @@
       </div>
     </section>
 
-    <!-- 6. Certifications -->
+    <!-- 6. Certifications (Rendered from data/hasham-certifications.js) -->
     <section class="section" id="certifications" aria-labelledby="ha-certs-title">
       <div class="container">
         <header class="section-header center reveal">
           <span class="section-eyebrow">Verified Learning</span>
           <h2 class="section-title" id="ha-certs-title">Certifications</h2>
-          <p class="section-subtitle">Internship completions and official recognitions. Click any card to inspect details or open the certificate once uploaded.</p>
+          <p class="section-subtitle">Organized by discipline and rendered from centralized certificate data. Only categories with verified entries are displayed.</p>
         </header>
 
-        <div class="ha-certs-grid">
-          <article class="ha-cert-card reveal">
-            <div class="ha-cert-badge-row">
-              <span class="ha-cert-issuer">CodeAlpha</span>
-              <span class="ha-chip">Internship</span>
-            </div>
-            <h3>Python Programming Virtual Internship</h3>
-            <div class="ha-cert-meta">
-              <span><strong>Issue Date:</strong> To be added</span>
-              <span><strong>Credential ID:</strong> To be added</span>
-            </div>
-            <div class="ha-cert-actions">
-              <button
-                type="button"
-                class="btn btn-gold btn-sm"
-                data-open-cert
-                data-cert-title="Python Programming Virtual Internship"
-                data-cert-issuer="CodeAlpha"
-                data-cert-date="To be added"
-                data-cert-id="To be added"
-                data-cert-file=""
-              >
-                View Certificate
-              </button>
-            </div>
-          </article>
-
-          <article class="ha-cert-card reveal reveal-delay">
-            <div class="ha-cert-badge-row">
-              <span class="ha-cert-issuer">Arch Technologies</span>
-              <span class="ha-chip">Internship</span>
-            </div>
-            <h3>C++ Programming Internship</h3>
-            <div class="ha-cert-meta">
-              <span><strong>Issue Date:</strong> To be added</span>
-              <span><strong>Credential ID:</strong> To be added</span>
-            </div>
-            <div class="ha-cert-actions">
-              <button
-                type="button"
-                class="btn btn-gold btn-sm"
-                data-open-cert
-                data-cert-title="C++ Programming Internship"
-                data-cert-issuer="Arch Technologies"
-                data-cert-date="To be added"
-                data-cert-id="To be added"
-                data-cert-file=""
-              >
-                View Certificate
-              </button>
-            </div>
-          </article>
-
-          <article class="ha-cert-card reveal">
-            <div class="ha-cert-badge-row">
-              <span class="ha-cert-issuer">Kukkiwon</span>
-              <span class="ha-chip">Official Rank</span>
-            </div>
-            <h3>1st Dan Taekwondo Black Belt</h3>
-            <div class="ha-cert-meta">
-              <span><strong>Issue Date:</strong> 14 August 2023</span>
-              <span><strong>Credential ID:</strong> To be added</span>
-            </div>
-            <div class="ha-cert-actions">
-              <button
-                type="button"
-                class="btn btn-gold btn-sm"
-                data-open-cert
-                data-cert-title="Kukkiwon 1st Dan Taekwondo Black Belt"
-                data-cert-issuer="Kukkiwon (World Taekwondo Headquarters)"
-                data-cert-date="14 August 2023"
-                data-cert-id="To be added"
-                data-cert-file=""
-              >
-                View Certificate
-              </button>
-            </div>
-          </article>
+        <div class="ha-certs-toolbar reveal">
+          <span class="ha-certs-count-badge" id="ha-certs-count-badge" aria-live="polite">0 Certificates</span>
+          <div class="ha-certs-filter-bar" id="ha-certs-filter-bar" role="group" aria-label="Filter certifications by category"></div>
         </div>
+
+        <div id="ha-certs-root"></div>
+
+        <p class="ha-missing-note reveal">
+          <strong>Manage certificates easily:</strong> Add verified entries, dates, credential IDs, links, and PDF/image paths in <code>data/hasham-certifications.js</code>. Missing details are left blank rather than guessed.
+        </p>
       </div>
     </section>
 
@@ -863,7 +796,9 @@
   <div class="ha-toast" id="ha-toast" role="status" aria-live="polite"></div>
 
   <script src="../data/content.js"></script>
+  <script src="../data/hasham-certifications.js"></script>
   <script src="../assets/js/portfolio.js"></script>
   <script src="../assets/js/hasham-portfolio.js"></script>
+  <script src="../assets/js/hasham-certifications.js"></script>
 </body>
 </html>
