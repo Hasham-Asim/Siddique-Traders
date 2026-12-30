@@ -643,6 +643,13 @@ window.SIDDIQUE_CONTENT = {
         title: "Video Editing",
         description:
           "Professional video post-production, promotional reels, corporate storytelling, color grading, and motion graphics tailored for digital platforms."
+      },
+      {
+        icon: "smartphone",
+        tag: "Software & Mobile",
+        title: "App Development",
+        description:
+          "Custom mobile application development for iOS and Android, focused on intuitive UI/UX, reliable performance, and scalable business workflows."
       }
     ]
   },
