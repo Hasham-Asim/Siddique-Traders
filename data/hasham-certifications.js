@@ -41,7 +41,7 @@ window.HASHAM_CERTIFICATIONS = {
       credentialId: "11096898",
       credentialUrl: "",
       certificateFile: "../assets/docs/certificates/simplilearn-intro-to-ai.pdf",
-      thumbnail: "",
+      thumbnail: "../assets/images/certificates/simplilearn-intro-to-ai.jpg",
       skills: ["Artificial Intelligence", "AI Fundamentals"],
       category: "ai-ml"
     },
@@ -53,7 +53,7 @@ window.HASHAM_CERTIFICATIONS = {
       credentialId: "11018402",
       credentialUrl: "",
       certificateFile: "../assets/docs/certificates/simplilearn-ml-using-python.pdf",
-      thumbnail: "",
+      thumbnail: "../assets/images/certificates/simplilearn-ml-using-python.jpg",
       skills: ["Machine Learning", "Python"],
       category: "ai-ml"
     },
@@ -77,7 +77,7 @@ window.HASHAM_CERTIFICATIONS = {
       credentialId: "11006241",
       credentialUrl: "",
       certificateFile: "../assets/docs/certificates/simplilearn-chatgpt-cybersecurity.pdf",
-      thumbnail: "",
+      thumbnail: "../assets/images/certificates/simplilearn-chatgpt-cybersecurity.jpg",
       skills: ["Cybersecurity", "Generative AI"],
       category: "cybersecurity"
     },
