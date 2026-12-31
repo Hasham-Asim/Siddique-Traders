@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="TruthLens News Credibility Analyzer banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060d18"/>
+      <stop offset="58%" stop-color="#0e1f3a"/>
+      <stop offset="100%" stop-color="#152b4f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#e0b95e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e0b95e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#bg)"/>
+  <rect width="800" height="440" fill="url(#glow)"/>
+  <rect x="44" y="42" width="184" height="32" rx="16" fill="#e0b95e" fill-opacity="0.14" stroke="#e0b95e" stroke-opacity="0.45"/>
+  <text x="136" y="63" text-anchor="middle" fill="#e0b95e" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">C++ · DATA STRUCTURES</text>
+  <text x="44" y="132" fill="#ffffff" font-family="Georgia, serif" font-size="42" font-weight="700">TruthLens</text>
+  <text x="44" y="176" fill="#e0b95e" font-family="Georgia, serif" font-size="28" font-weight="700">News Credibility Analyzer</text>
+  <text x="44" y="216" fill="#cbd5e1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15">Rule-based scoring, related story linking &amp; suspicious flagging</text>
+  <g transform="translate(44, 254)" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="106" height="30" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="53" y="19" text-anchor="middle" fill="#f8fafc">Hash Table</text>
+    <rect x="118" y="0" width="106" height="30" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="171" y="19" text-anchor="middle" fill="#f8fafc">Linked List</text>
+    <rect x="236" y="0" width="76" height="30" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="274" y="19" text-anchor="middle" fill="#f8fafc">BST</text>
+    <rect x="0" y="42" width="88" height="30" rx="8" fill="#e0b95e" fill-opacity="0.14" stroke="#e0b95e" stroke-opacity="0.4"/>
+    <text x="44" y="61" text-anchor="middle" fill="#edd085">Graph</text>
+    <rect x="100" y="42" width="104" height="30" rx="8" fill="#e0b95e" fill-opacity="0.14" stroke="#e0b95e" stroke-opacity="0.4"/>
+    <text x="152" y="61" text-anchor="middle" fill="#edd085">Min-Heap</text>
+  </g>
+  <g transform="translate(534, 118)">
+    <rect width="222" height="206" rx="16" fill="#091528" stroke="#e0b95e" stroke-opacity="0.32"/>
+    <circle cx="102" cy="96" r="44" fill="none" stroke="#e0b95e" stroke-width="5"/>
+    <line x1="134" y1="128" x2="168" y2="162" stroke="#e0b95e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M84 96 L97 109 L122 83" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="44" y="402" fill="#94a3b8" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13">github.com/hashamasim62/TruthLens</text>
+</svg>
