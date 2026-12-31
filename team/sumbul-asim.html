@@ -31,6 +31,7 @@
     })();
   </script>
   <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/hasham-portfolio.css" />
 </head>
 <body data-member-id="sumbul-asim">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -59,6 +60,7 @@
           <li><a href="#education" class="nav-link">Education</a></li>
           <li><a href="#experience" class="nav-link">Experience</a></li>
           <li><a href="#leadership-dev" class="nav-link">Achievements</a></li>
+          <li><a href="#certifications" class="nav-link">Certificates</a></li>
           <li><a href="#publications" class="nav-link">Publications</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
@@ -173,6 +175,24 @@
           <p class="section-subtitle">International learning series, policy symposiums, parliamentary simulations, and merit recognitions.</p>
         </header>
         <div class="ir-awards-grid" id="ir-dev-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6b. Verified Certificates & Internship Letters -->
+    <section class="section" id="certifications" aria-labelledby="sa-certs-title">
+      <div class="container">
+        <header class="section-header center reveal">
+          <span class="section-eyebrow">Verified Credentials</span>
+          <h2 class="section-title" id="sa-certs-title">Certificates &amp; Internship Letters</h2>
+          <p class="section-subtitle">Original internship certificates, academic credentials, and UN SDG leadership workshops. Click any card to view full size or zoom.</p>
+        </header>
+
+        <div class="ha-certs-toolbar reveal">
+          <span class="ha-certs-count-badge" id="ha-certs-count-badge" aria-live="polite">0 Certificates</span>
+          <div class="ha-certs-filter-bar" id="ha-certs-filter-bar" role="group" aria-label="Filter certifications by category"></div>
+        </div>
+
+        <div id="ha-certs-root"></div>
       </div>
     </section>
 
@@ -336,7 +356,23 @@
     <span class="whatsapp-label">WhatsApp</span>
   </a>
 
+  <!-- Certificate Viewer Modal -->
+  <div class="ha-modal" id="ha-cert-modal" role="dialog" aria-modal="true" aria-labelledby="ha-cert-modal-title" hidden>
+    <div class="ha-modal-dialog">
+      <div class="ha-modal-header">
+        <h3 id="ha-cert-modal-title">Certificate Details</h3>
+        <button type="button" class="ha-modal-close" id="ha-cert-modal-close" aria-label="Close certificate viewer">&times;</button>
+      </div>
+      <div class="ha-modal-body">
+        <div id="ha-cert-modal-meta"></div>
+        <div class="ha-cert-preview-box" id="ha-cert-modal-preview"></div>
+      </div>
+    </div>
+  </div>
+
   <script src="../data/content.js"></script>
+  <script src="../data/sumbul-certifications.js"></script>
   <script src="../assets/js/portfolio.js"></script>
+  <script src="../assets/js/hasham-certifications.js"></script>
 </body>
 </html>

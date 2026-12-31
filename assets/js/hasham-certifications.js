@@ -11,7 +11,7 @@
 (function () {
   "use strict";
 
-  const data = window.HASHAM_CERTIFICATIONS;
+  const data = window.PORTFOLIO_CERTIFICATIONS || window.HASHAM_CERTIFICATIONS;
   const root = document.getElementById("ha-certs-root");
   const filterBar = document.getElementById("ha-certs-filter-bar");
   const countBadge = document.getElementById("ha-certs-count-badge");
