@@ -391,10 +391,11 @@
         </header>
 
         <div class="ha-filter-bar" role="group" aria-label="Filter projects by category">
-          <button type="button" class="ha-filter-btn is-active" data-filter="all" aria-pressed="true">All (10)</button>
+          <button type="button" class="ha-filter-btn is-active" data-filter="all" aria-pressed="true">All (12)</button>
           <button type="button" class="ha-filter-btn" data-filter="ai-ml" aria-pressed="false">AI / ML</button>
           <button type="button" class="ha-filter-btn" data-filter="python" aria-pressed="false">Python</button>
           <button type="button" class="ha-filter-btn" data-filter="cpp" aria-pressed="false">C++</button>
+          <button type="button" class="ha-filter-btn" data-filter="assembly" aria-pressed="false">Assembly</button>
           <button type="button" class="ha-filter-btn" data-filter="web" aria-pressed="false">Web</button>
           <button type="button" class="ha-filter-btn" data-filter="hardware" aria-pressed="false">Arduino / IoT</button>
           <button type="button" class="ha-filter-btn" data-filter="research" aria-pressed="false">Research</button>
@@ -512,11 +513,12 @@
             </div>
             <div class="ha-project-body">
               <h3>Chess Game (OOP Project)</h3>
-              <p>A C++ Chess Game applying object-oriented programming principles to model board state, pieces, and game logic.</p>
+              <p>Chess engine with full game rules (check, checkmate, castling, en passant), a React web interface, and an offline Android app.</p>
               <div class="ha-chip-row">
-                <span class="ha-chip">C++</span>
-                <span class="ha-chip">OOP</span>
-                <span class="ha-chip">Game Logic</span>
+                <span class="ha-chip">C++ (OOP)</span>
+                <span class="ha-chip">React</span>
+                <span class="ha-chip">Vite</span>
+                <span class="ha-chip">Android NDK/JNI</span>
               </div>
               <div class="ha-project-links">
                 <a class="ha-project-link" href="https://github.com/hashamasim62/Chess-Project" target="_blank" rel="noopener noreferrer">
@@ -530,6 +532,50 @@
                 <a class="ha-project-link" href="https://github.com/hashamasim62/Chess-Project/releases/latest/download/OOP-Chess.apk" target="_blank" rel="noopener noreferrer">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                   Download APK
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="ha-project-card reveal reveal-delay" data-category="cpp">
+            <div class="ha-project-visual has-banner">
+              <img src="../assets/images/projects/banner-truthlens.svg" alt="TruthLens News Credibility Analyzer banner" loading="lazy" />
+            </div>
+            <div class="ha-project-body">
+              <h3>TruthLens: News Credibility Analyzer</h3>
+              <p>Group project building a rule-based system that scores news articles, links related stories, and flags suspicious ones using hand-written C++ data structures.</p>
+              <div class="ha-chip-row">
+                <span class="ha-chip">C++</span>
+                <span class="ha-chip">Hash Table</span>
+                <span class="ha-chip">BST</span>
+                <span class="ha-chip">Graph</span>
+                <span class="ha-chip">Min-Heap</span>
+              </div>
+              <div class="ha-project-links">
+                <a class="ha-project-link" href="https://github.com/hashamasim62/TruthLens" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+                  View Repository
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="ha-project-card reveal" data-category="assembly">
+            <div class="ha-project-visual has-banner">
+              <img src="../assets/images/projects/banner-super-mario.svg" alt="Super Mario 16-bit x86 Assembly platformer banner" loading="lazy" />
+            </div>
+            <div class="ha-project-body">
+              <h3>Super Mario Platform Game (Team of 3)</h3>
+              <p>16-bit DOS platformer written in x86 Assembly (NASM + DOSBox); worked on the graphics, tile, and HUD rendering modules.</p>
+              <div class="ha-chip-row">
+                <span class="ha-chip">x86 Assembly</span>
+                <span class="ha-chip">NASM</span>
+                <span class="ha-chip">DOSBox</span>
+              </div>
+              <div class="ha-project-links">
+                <a class="ha-project-link" href="https://github.com/hashamasim62/Super_Mario" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+                  View Repository
                 </a>
               </div>
             </div>
