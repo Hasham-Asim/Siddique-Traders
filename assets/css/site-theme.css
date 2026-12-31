@@ -713,3 +713,128 @@ video {
     justify-content: center;
   }
 }
+
+/* ==========================================================================
+   UNIVERSAL MOBILE POLISH (XS 320px · Standard · Phablet · Landscape · Safe Area)
+   ========================================================================== */
+a,
+button,
+.btn,
+.ha-filter-btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 767px) {
+  /* Prevent iOS Safari zoom on input focus */
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+
+  /* Safe-area insets for notched phones (iPhone/Android gesture bar) */
+  .site-header {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .container {
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+
+  .site-footer {
+    padding-bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .whatsapp-float {
+    right: max(14px, env(safe-area-inset-right, 0px));
+    bottom: max(14px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .ha-toast {
+    bottom: max(18px, env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Single-column safety across all remaining grids */
+  .ha-pillars-grid,
+  .ha-skills-grid,
+  .ha-exp-grid,
+  .ha-projects-grid,
+  .ha-certs-grid,
+  .ha-showcase-grid,
+  .ha-achievements-grid,
+  .ir-pillars-grid,
+  .ir-exp-grid,
+  .ir-awards-grid,
+  .ir-skills-layout,
+  .other-leaders-grid,
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .ha-zoom-viewport {
+    -webkit-overflow-scrolling: touch;
+    max-height: 55dvh;
+  }
+
+  /* Keep hero canvas subtle behind text on mobile */
+  .ha-three-layer {
+    opacity: 0.45;
+  }
+
+  .ha-modal-dialog {
+    max-height: 92dvh;
+  }
+
+  .ha-modal-close {
+    min-width: 40px;
+    min-height: 40px;
+  }
+}
+
+/* Extra-small phones (320px – 360px) */
+@media (max-width: 360px) {
+  .container {
+    padding-inline: 12px;
+  }
+
+  .brand-logo {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-name {
+    font-size: 0.92rem;
+  }
+
+  .ha-hero-name {
+    font-size: 2.15rem !important;
+  }
+
+  .section-title {
+    font-size: 1.55rem;
+  }
+
+  .ha-portrait-card {
+    max-width: 220px;
+  }
+}
+
+/* Landscape phones */
+@media (max-height: 540px) and (orientation: landscape) {
+  .hero,
+  .ir-hero,
+  .portfolio-hero,
+  .ha-hero {
+    padding-block: 28px 24px;
+  }
+
+  .ha-modal-dialog {
+    max-height: 94dvh;
+  }
+
+  .ha-cert-iframe {
+    height: 240px;
+  }
+}
