@@ -497,16 +497,16 @@ window.SIDDIQUE_CONTENT = {
         ],
         specialties: [
           "Python",
-          "C++ & OOP",
+          "C++ & Data Structures",
+          "x86 Assembly (NASM)",
           "AI / ML Fundamentals",
-          "Software Development",
           "Problem Solving"
         ],
         skills: [
-          { title: "Programming (Python & C++)", detail: "Writing structured programs using Python, C++, file handling, and object-oriented programming concepts." },
-          { title: "AI & Machine Learning Fundamentals", detail: "Building a strong foundation in Artificial Intelligence and Machine Learning concepts as part of BSAI studies." },
-          { title: "Software Development & Git", detail: "Version control with Git and GitHub, modular problem solving, and practical application development." },
-          { title: "Leadership & Communication", detail: "Research project leadership, TED-style public speaking, and disciplined martial arts training." }
+          { title: "Programming (Python, C++ & x86 Assembly)", detail: "Writing structured programs in Python, C++ (OOP & Data Structures), and 16-bit x86 Assembly (NASM)." },
+          { title: "AI & Machine Learning Fundamentals", detail: "Building a strong foundation in Artificial Intelligence and Machine Learning concepts as part of BSAI studies (4th semester)." },
+          { title: "Software Development & Git", detail: "Version control with Git and GitHub, file handling, modular problem solving, and practical application development." },
+          { title: "Leadership & Communication", detail: "Research project leadership, TED-style public speaking, and disciplined martial arts training (English, Urdu, Punjabi)." }
         ],
         portfolioProjects: [
           {
