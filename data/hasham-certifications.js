@@ -140,6 +140,18 @@ window.HASHAM_CERTIFICATIONS = {
       thumbnail: "../assets/images/certificates/beacon-blaze-2024-cricket-winner.jpg",
       skills: ["Winner", "Teamwork", "Sports Achievement"],
       category: "honors"
+    },
+    {
+      title: "Silver Award – American Mathematics Olympiad 2022 (Grade 08)",
+      organization: "SIMCC & SIU STEM Education Research Center",
+      orgMonogram: "AM",
+      issueDate: "2022",
+      credentialId: "AMC22/1378 (Serial: SIU/22/NG/1143)",
+      credentialUrl: "",
+      certificateFile: "../assets/images/certificates/american-math-olympiad-2022.jpg",
+      thumbnail: "../assets/images/certificates/american-math-olympiad-2022.jpg",
+      skills: ["Mathematics", "Problem Solving", "Silver Award"],
+      category: "honors"
     }
   ]
 };
