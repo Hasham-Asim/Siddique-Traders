@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-label="Siddique Traders Official Brand Banner">
+  <defs>
+    <linearGradient id="banner-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120c28"/>
+      <stop offset="52%" stop-color="#1b1136"/>
+      <stop offset="100%" stop-color="#2f355f"/>
+    </linearGradient>
+    <radialGradient id="banner-glow-orange" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#ff6b2b" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ff6b2b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="banner-glow-dusk" cx="16%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#5d66a8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#5d66a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="banner-orange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6b2b"/>
+      <stop offset="100%" stop-color="#ff9c6e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="520" fill="url(#banner-bg)"/>
+  <rect width="1600" height="520" fill="url(#banner-glow-orange)"/>
+  <rect width="1600" height="520" fill="url(#banner-glow-dusk)"/>
+
+  <!-- Subtle 8px-aligned architectural grid lines -->
+  <g stroke="#ffffff" stroke-opacity="0.045" stroke-width="1">
+    <line x1="0" y1="130" x2="1600" y2="130"/>
+    <line x1="0" y1="260" x2="1600" y2="260"/>
+    <line x1="0" y1="390" x2="1600" y2="390"/>
+    <line x1="320" y1="0" x2="320" y2="520"/>
+    <line x1="640" y1="0" x2="640" y2="520"/>
+    <line x1="960" y1="0" x2="960" y2="520"/>
+    <line x1="1280" y1="0" x2="1280" y2="520"/>
+  </g>
+
+  <!-- Monumental Type in the Scene -->
+  <text
+    x="800"
+    y="495"
+    text-anchor="middle"
+    fill="#ffffff"
+    fill-opacity="0.045"
+    font-family="Georgia, serif"
+    font-size="220"
+    font-weight="700"
+    letter-spacing="18"
+  >LEGACY</text>
+
+  <!-- Left Shield Emblem -->
+  <g transform="translate(112, 118) scale(2.84)">
+    <path
+      d="M50 7 L86 21 L84 58 C83 72 68 84 50 93 C32 84 17 72 16 58 L14 21 Z"
+      fill="#1b1136"
+      fill-opacity="0.65"
+      stroke="#FFFFFF"
+      stroke-width="3.6"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M23 27.5 L50 17 L77 27.5 L77 35.5 L50 25 L23 35.5 Z"
+      fill="url(#banner-orange)"
+    />
+    <path
+      d="M50 32 L75 42 L75 50 L50 41 L36 46.5 L36 49.5 L75 61 L75 72 L50 82 L25 72 L25 63.5 L50 73 L64 67.5 L64 64 L25 52.5 L25 42 Z"
+      fill="#FFFFFF"
+    />
+  </g>
+
+  <!-- Brand Lockup -->
+  <g transform="translate(464, 0)">
+    <rect x="0" y="128" width="276" height="36" rx="18" fill="#ff6b2b" fill-opacity="0.16" stroke="#ff9c6e" stroke-opacity="0.5"/>
+    <text x="138" y="151" text-anchor="middle" fill="#ffb08c" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="2">ESTABLISHED FAMILY ENTERPRISE</text>
+
+    <text x="0" y="252" fill="#ffffff" font-family="Georgia, serif" font-size="86" font-weight="700">Siddique Traders</text>
+    <text x="0" y="308" fill="#e3e6f7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="28" font-weight="500">Built on Trust, Integrity &amp; Legacy</text>
+
+    <rect x="0" y="346" width="120" height="5" rx="2.5" fill="url(#banner-orange)"/>
+
+    <text x="0" y="392" fill="#c7cce8" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="19">Trading · Engineering Supply · Creative &amp; Digital Solutions</text>
+  </g>
+</svg>
