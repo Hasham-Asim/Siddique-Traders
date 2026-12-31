@@ -52,19 +52,71 @@ body.ha-ds-active {
   background-attachment: fixed;
 }
 
-/* Subtle glass surface elevation on sections so violet/dusk 60-30 holds across scroll */
+/* Guaranteed high-contrast section backgrounds matching active Light/Dark theme */
 body.ha-ds-active .section {
   padding-block: var(--ha-space-48);
-  background: rgba(255, 255, 255, calc(0.06 + var(--ha-day-progress) * 0.86));
-  backdrop-filter: blur(8px);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  transition: background 0.25s linear;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  backdrop-filter: none;
+  border-top: 1px solid var(--border-subtle);
 }
 
 body.ha-ds-active .ha-section-alt {
-  background: rgba(27, 17, 54, calc(0.68 - var(--ha-day-progress) * 0.56));
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--bg-surface-alt);
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+body.ha-ds-active .section .section-title,
+body.ha-ds-active .ha-section-alt .section-title {
+  color: var(--text-primary);
+}
+
+body.ha-ds-active .section .section-subtitle,
+body.ha-ds-active .ha-section-alt .section-subtitle {
+  color: var(--text-secondary);
+}
+
+body.ha-ds-active .section .section-eyebrow,
+body.ha-ds-active .ha-section-alt .section-eyebrow {
+  color: var(--gold-dark);
+}
+
+[data-theme="dark"] body.ha-ds-active .section .section-eyebrow,
+[data-theme="dark"] body.ha-ds-active .ha-section-alt .section-eyebrow {
+  color: var(--gold-light);
+}
+
+/* Filter buttons: explicit readable contrast in both light & dark modes */
+body.ha-ds-active .ha-filter-btn {
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+}
+
+body.ha-ds-active .ha-filter-btn.is-active {
+  color: #ffffff;
+  background: var(--ha-deep-violet);
+  border-color: var(--ha-deep-violet);
+}
+
+body.ha-ds-active .ha-filter-bar.has-pill-guide .ha-filter-btn:not(.is-active),
+body.ha-ds-active .ha-certs-filter-bar.has-pill-guide .ha-filter-btn:not(.is-active) {
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+}
+
+body.ha-ds-active .ha-filter-bar.has-pill-guide .ha-filter-btn.is-active,
+body.ha-ds-active .ha-certs-filter-bar.has-pill-guide .ha-filter-btn.is-active {
+  color: #ffffff;
+  background: transparent;
+  border-color: transparent;
+}
+
+[data-theme="dark"] body.ha-ds-active .ha-tab-pill-guide {
+  background: var(--ha-accent-orange);
 }
 
 /* Maintain crisp legibility in the initial night phase */
