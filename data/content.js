@@ -491,9 +491,9 @@ window.SIDDIQUE_CONTENT = {
         quote: "Continuous learning, clean fundamentals, and practical building turn curiosity into real engineering impact.",
         highlights: [
           "BS Artificial Intelligence undergraduate at FAST-NUCES, Chiniot-Faisalabad (2025–2029)",
-          "Completed Python Programming Virtual Internship at CodeAlpha",
-          "Built practical Python, C++, and Arduino IoT projects",
-          "Kukkiwon 1st Dan Taekwondo Black Belt (14 August 2023) & public speaker"
+          "Python & C++ Programming Internships at CodeAlpha (2026)",
+          "Silver Award, American Mathematics Olympiad 2022 & practical AI/ML/IoT projects",
+          "Kukkiwon 1st Dan Taekwondo Black Belt (14 Aug 2023) & Beacon Blaze 2024 Cricket Winner"
         ],
         specialties: [
           "Python",
