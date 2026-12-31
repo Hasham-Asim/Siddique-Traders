@@ -938,14 +938,22 @@ button,
 
 /* ==========================================================================
    FRONT PAGE HERO — BLURRED SUNSET PORT BANNER BACKGROUND
+   Targets both .hero and .hero-section (index.html uses .hero-section)
    ========================================================================== */
-.hero {
+.hero,
+.hero-section {
   position: relative;
   overflow: hidden;
   isolation: isolate;
+  background: #1b1136;
 }
 
-.hero::before {
+.hero-section .hero-backdrop {
+  display: none;
+}
+
+.hero::before,
+.hero-section::before {
   content: "";
   position: absolute;
   inset: -6px;
@@ -953,30 +961,33 @@ button,
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: blur(1.5px);
-  transform: scale(1.02);
-  opacity: 0.92;
+  filter: blur(2px);
+  transform: scale(1.03);
+  opacity: 0.94;
   z-index: 0;
   pointer-events: none;
 }
 
-.hero::after {
+.hero::after,
+.hero-section::after {
   content: "";
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(95deg, rgba(18, 12, 40, 0.68) 0%, rgba(27, 17, 54, 0.42) 52%, rgba(27, 17, 54, 0.24) 100%),
-    linear-gradient(180deg, rgba(18, 12, 40, 0.28) 0%, rgba(18, 12, 40, 0.48) 100%);
+    linear-gradient(95deg, rgba(18, 12, 40, 0.72) 0%, rgba(27, 17, 54, 0.44) 52%, rgba(27, 17, 54, 0.25) 100%),
+    linear-gradient(180deg, rgba(18, 12, 40, 0.25) 0%, rgba(18, 12, 40, 0.48) 100%);
   z-index: 1;
   pointer-events: none;
 }
 
-.hero > .container {
+.hero > .container,
+.hero-section > .container {
   position: relative;
   z-index: 3;
 }
 
-.hero > .st-scene-type {
+.hero > .st-scene-type,
+.hero-section > .st-scene-type {
   z-index: 2;
 }
 
