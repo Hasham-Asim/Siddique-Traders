@@ -89,8 +89,20 @@ window.HASHAM_CERTIFICATIONS = {
       credentialId: "CA/DF1/208357",
       credentialUrl: "",
       certificateFile: "../assets/docs/certificates/codealpha-python-internship.pdf",
-      thumbnail: "",
+      thumbnail: "../assets/images/certificates/codealpha-python-internship.jpg",
       skills: ["Python", "Problem Solving", "Console Applications"],
+      category: "python"
+    },
+    {
+      title: "Letter of Recommendation — Python Programming Internship",
+      organization: "CodeAlpha",
+      orgMonogram: "CA",
+      issueDate: "20 August 2026",
+      credentialId: "CA/DF1/208357",
+      credentialUrl: "",
+      certificateFile: "../assets/docs/certificates/codealpha-python-lor.pdf",
+      thumbnail: "../assets/images/certificates/codealpha-python-lor.jpg",
+      skills: ["Analytical Skills", "Adaptability", "Collaboration"],
       category: "python"
     },
     {
