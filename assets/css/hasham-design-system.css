@@ -1,0 +1,245 @@
+/* ==========================================================================
+   HASHAM ASIM — 7-POINT DESIGN SYSTEM
+   1. 3 Brand Colours · 2 Fonts · 1 Eight-Point Spacing Scale
+   2. 8px Grid: 8, 16, 24, 32, 48
+   3. Typography Scale: 124px headline · 30px body · 26px label (fluid clamp)
+   4. 60-30-10 Rule: 60% Dusk Sky · 30% Deep Violet · 10% Orange CTA
+   5. Three.js 3D Glass-Card Hero Container
+   6. GSAP ScrollTrigger Night-to-Day CSS Variables
+   7. Micro-Interactions: Hover, Press & Success States for Every Button
+   ========================================================================== */
+
+:root {
+  /* --- 1 & 4. 3 Brand Colours (60-30-10 Rule) --- */
+  --ha-dusk-sky: #2f355f;       /* 60% dominant dusk sky */
+  --ha-deep-violet: #1b1136;    /* 30% secondary deep violet */
+  --ha-accent-orange: #ff6b2b;  /* 10% accent orange for CTAs */
+  --ha-orange-press: #e05317;
+  --ha-success: #16a34a;
+
+  /* Night-to-day dynamic scroll tokens (animated by GSAP ScrollTrigger) */
+  --ha-sky-top: #12102b;
+  --ha-sky-mid: #2f355f;
+  --ha-sky-bottom: #4b3f72;
+  --ha-day-progress: 0;
+
+  /* --- 1. 2 Fonts --- */
+  --ha-font-display: "Cormorant Garamond", Georgia, serif;
+  --ha-font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* --- 1 & 2. 1 Eight-Point Spacing Scale (8, 16, 24, 32, 48) --- */
+  --ha-space-8: 8px;
+  --ha-space-16: 16px;
+  --ha-space-24: 24px;
+  --ha-space-32: 32px;
+  --ha-space-48: 48px;
+
+  /* --- 3. 3 Typography Sizes (fluid up to 124 / 30 / 26px) --- */
+  --ha-text-headline: clamp(3rem, 8.2vw, 124px);
+  --ha-text-body: clamp(1rem, 1.55vw, 30px);
+  --ha-text-label: clamp(0.875rem, 1.15vw, 26px);
+}
+
+/* Cinematic Night-to-Day page backdrop driven by ScrollTrigger */
+body.ha-ds-active {
+  font-family: var(--ha-font-body);
+  background: linear-gradient(
+    180deg,
+    var(--ha-sky-top) 0%,
+    var(--ha-sky-mid) 45%,
+    var(--ha-sky-bottom) 100%
+  );
+  background-attachment: fixed;
+}
+
+/* Subtle glass surface elevation on sections so violet/dusk 60-30 holds across scroll */
+body.ha-ds-active .section {
+  padding-block: var(--ha-space-48);
+  background: rgba(255, 255, 255, calc(0.06 + var(--ha-day-progress) * 0.86));
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.25s linear;
+}
+
+body.ha-ds-active .ha-section-alt {
+  background: rgba(27, 17, 54, calc(0.68 - var(--ha-day-progress) * 0.56));
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Maintain crisp legibility in the initial night phase */
+body.ha-ds-active .section-title {
+  font-family: var(--ha-font-display);
+  line-height: 1.04;
+  margin-bottom: var(--ha-space-16);
+}
+
+body.ha-ds-active .section-eyebrow,
+body.ha-ds-active .ha-availability-pill,
+body.ha-ds-active .ha-chip,
+body.ha-ds-active .ha-skill-level {
+  font-family: var(--ha-font-body);
+  letter-spacing: 0.04em;
+}
+
+/* --- 5. Three.js 3D Glass-Card Hero --- */
+body.ha-ds-active .ha-hero {
+  position: relative;
+  padding-block: var(--ha-space-48);
+  background:
+    radial-gradient(circle at 80% 24%, rgba(255, 107, 43, 0.22), transparent 44%),
+    radial-gradient(circle at 18% 82%, rgba(27, 17, 54, 0.85), transparent 55%),
+    linear-gradient(155deg, #12102b 0%, var(--ha-dusk-sky) 56%, var(--ha-deep-violet) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.ha-three-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ha-three-layer canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+body.ha-ds-active .ha-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+body.ha-ds-active .ha-hero-name {
+  font-family: var(--ha-font-display);
+  font-size: var(--ha-text-headline);
+  line-height: 0.96;
+  margin-bottom: var(--ha-space-16);
+}
+
+body.ha-ds-active .ha-hero-headline {
+  font-family: var(--ha-font-body);
+  font-size: var(--ha-text-label);
+  color: #ffd5bd;
+  margin-bottom: var(--ha-space-24);
+}
+
+body.ha-ds-active .ha-hero-bio {
+  font-family: var(--ha-font-body);
+  font-size: var(--ha-text-body);
+  line-height: 1.48;
+  margin-bottom: var(--ha-space-32);
+  max-width: 44ch;
+}
+
+body.ha-ds-active .ha-hero-meta {
+  gap: var(--ha-space-16) var(--ha-space-24);
+  margin-bottom: var(--ha-space-32);
+}
+
+body.ha-ds-active .ha-hero-actions {
+  gap: var(--ha-space-16);
+}
+
+/* Portrait glass card */
+body.ha-ds-active .ha-portrait-card {
+  padding: var(--ha-space-16);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow: 0 24px 64px rgba(10, 6, 26, 0.48);
+  transform-style: preserve-3d;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+/* 8px grid normalization for main card groups */
+body.ha-ds-active .ha-skills-grid,
+body.ha-ds-active .ha-exp-grid,
+body.ha-ds-active .ha-projects-grid,
+body.ha-ds-active .ha-certs-grid,
+body.ha-ds-active .ha-showcase-grid,
+body.ha-ds-active .ha-achievements-grid {
+  gap: var(--ha-space-24);
+}
+
+body.ha-ds-active .ha-skill-card,
+body.ha-ds-active .ha-exp-card,
+body.ha-ds-active .ha-achievement-card,
+body.ha-ds-active .ha-edu-card {
+  padding: var(--ha-space-24);
+  border-color: rgba(27, 17, 54, 0.14);
+}
+
+/* --- 4 & 7. 10% Orange CTA + Micro-Interactions (Hover, Press, Success) --- */
+body.ha-ds-active .btn-gold {
+  background: var(--ha-accent-orange);
+  border-color: var(--ha-accent-orange);
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(255, 107, 43, 0.32);
+}
+
+body.ha-ds-active .btn-gold:hover {
+  background: #ff7e45;
+  border-color: #ff7e45;
+  color: #ffffff;
+}
+
+body.ha-ds-active .btn,
+body.ha-ds-active .ha-filter-btn {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s ease,
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease;
+}
+
+/* Smooth hover state */
+body.ha-ds-active .btn:hover,
+body.ha-ds-active .ha-filter-btn:hover {
+  transform: translateY(-2px);
+}
+
+body.ha-ds-active .btn-gold:hover {
+  box-shadow: 0 12px 30px rgba(255, 107, 43, 0.44);
+}
+
+/* Tactile press state */
+body.ha-ds-active .btn:active,
+body.ha-ds-active .ha-filter-btn:active {
+  transform: translateY(1px) scale(0.96);
+  box-shadow: 0 4px 10px rgba(10, 6, 26, 0.28);
+}
+
+/* Success feedback state */
+body.ha-ds-active .btn.is-success,
+body.ha-ds-active .ha-filter-btn.is-success {
+  background: var(--ha-success) !important;
+  border-color: var(--ha-success) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 26px rgba(22, 163, 74, 0.38) !important;
+}
+
+body.ha-ds-active .btn.is-success::after {
+  content: " ✓";
+  font-weight: 700;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  body.ha-ds-active .btn,
+  body.ha-ds-active .ha-filter-btn,
+  body.ha-ds-active .ha-portrait-card {
+    transition: none !important;
+  }
+}
+
+/* Night-phase high contrast headings for initial dark dusk viewport */
+body.ha-ds-active .ha-night-card-wrap {
+  color: inherit;
+}
