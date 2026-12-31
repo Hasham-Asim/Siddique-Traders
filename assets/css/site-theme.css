@@ -177,3 +177,56 @@ textarea::placeholder {
   border-color: var(--border-subtle);
   color: var(--text-primary);
 }
+
+/* ==========================================================================
+   ORANGE CTA BUTTONS & DUSK-VIOLET SURFACES (60-30-10)
+   ========================================================================== */
+.hero,
+.ir-hero,
+.portfolio-hero,
+.site-footer {
+  background:
+    radial-gradient(circle at 82% 22%, rgba(255, 107, 43, 0.16), transparent 45%),
+    linear-gradient(155deg, #1b1136 0%, #2f355f 62%, #241b48 100%);
+}
+
+.btn-gold {
+  background: var(--st-accent-orange);
+  border-color: var(--st-accent-orange);
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(255, 107, 43, 0.28);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-gold:hover {
+  background: var(--st-accent-orange-hover);
+  border-color: var(--st-accent-orange-hover);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(255, 107, 43, 0.38);
+}
+
+.btn-gold:active {
+  transform: translateY(1px) scale(0.97);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--st-accent-orange);
+  outline-offset: 2px;
+}
+
+/* Smooth 8px-aligned theme toggle squash across all pages */
+.theme-toggle {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--st-accent-orange);
+}
+
+.theme-toggle:active {
+  transform: scale(1.16, 0.84);
+}
