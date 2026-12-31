@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Agriculture Soil Moisture Monitoring System — Documentation | Hasham Asim</title>
+  <meta
+    name="description"
+    content="Technical documentation for the Smart Agriculture Soil Moisture Monitoring System built with Arduino by Hasham Asim."
+  />
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("st-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/site-theme.css" />
+  <style>
+    .doc-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .doc-card h2 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      margin: 0 0 12px;
+      color: var(--text-primary);
+    }
+    .doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 0.94rem;
+    }
+    .doc-table th,
+    .doc-table td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+    .doc-table th {
+      color: var(--text-primary);
+      font-weight: 700;
+      background: var(--bg-surface-alt);
+    }
+    .doc-pre {
+      background: #120c28;
+      color: #f4f5ff;
+      padding: 18px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-family: Consolas, monospace;
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../team/hasham-asim.html#projects" class="brand" aria-label="Back to Hasham Asim Portfolio">
+        <img src="../assets/images/logo-mark.svg" alt="Siddique Traders emblem" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">Hasham Asim</span>
+          <span class="brand-sub">Project Documentation</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark and light mode">
+          <span class="theme-icon theme-icon-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+        </button>
+        <a href="../team/hasham-asim.html#projects" class="btn btn-gold btn-sm">← Back to Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="portfolio-hero">
+      <div class="container">
+        <span class="section-eyebrow">Arduino · Embedded Systems &amp; IoT</span>
+        <h1 style="font-family: var(--font-serif); font-size: clamp(2rem, 5vw, 3.2rem); margin: 8px 0 12px;">
+          Smart Agriculture Soil Moisture Monitoring System
+        </h1>
+        <p style="max-width: 64ch; line-height: 1.65;">
+          Technical overview, reference hardware architecture, wiring map, calibration logic, and future roadmap for the Arduino soil moisture monitoring prototype.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 920px;">
+        <article class="doc-card">
+          <h2>1. Overview &amp; Problem Statement</h2>
+          <p>
+            Traditional irrigation relies on fixed schedules or manual estimation, often leading to either
+            <strong>over-watering</strong> (water waste and root stress) or <strong>under-watering</strong> (reduced crop health).
+            This Arduino-based monitoring system continuously reads soil moisture levels and classifies them into
+            <strong>Dry</strong>, <strong>Optimal</strong>, and <strong>Wet</strong> states to support smarter watering decisions.
+          </p>
+        </article>
+
+        <article class="doc-card">
+          <h2>2. Reference Hardware Components</h2>
+          <div style="overflow-x: auto;">
+            <table class="doc-table">
+              <thead><tr><th>Component</th><th>Purpose</th></tr></thead>
+              <tbody>
+                <tr><td>Arduino Board (e.g., Uno / Nano)</td><td>Reads analog sensor output and evaluates threshold logic</td></tr>
+                <tr><td>Soil Moisture Sensor</td><td>Measures soil moisture content via analog voltage</td></tr>
+                <tr><td>Jumper Wires &amp; Breadboard</td><td>Connects power (`5V`), ground (`GND`), and analog signal (`A0`)</td></tr>
+                <tr><td>USB / 5V Power Supply</td><td>Powers the board and enables Serial Monitor output</td></tr>
+                <tr><td>Optional Alerts / Actuator</td><td>LEDs, buzzer, 16×2 LCD, or relay-controlled water pump</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <h2>3. System Workflow</h2>
+          <pre class="doc-pre">[ Soil Moisture Sensor ]
+          │
+          ▼  (Analog Voltage → 10-bit ADC: 0–1023)
+[ Arduino Microcontroller ]
+          │
+          ▼  (Calibration &amp; Threshold Comparison)
+   ┌──────┼──────────┐
+   ▼      ▼          ▼
+[ Dry ] [ Optimal ] [ Wet ]
+   │
+   ▼
+[ Serial Monitor / Status Alert / Optional Pump Trigger ]</pre>
+        </article>
+
+        <article class="doc-card">
+          <h2>4. Reference Moisture Bands</h2>
+          <p>After calibrating dry (open air / dry soil) and wet (moist soil) readings, values map to intuitive percentage ranges:</p>
+          <ul style="padding-left: 20px; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>0% – 30% (Dry):</strong> Irrigation recommended.</li>
+            <li><strong>31% – 70% (Optimal):</strong> Healthy moisture range; no watering needed.</li>
+            <li><strong>71% – 100% (Wet):</strong> Saturated soil; pause irrigation.</li>
+          </ul>
+        </article>
+
+        <article class="doc-card">
+          <h2>5. Future Enhancements</h2>
+          <ul style="padding-left: 20px; line-height: 1.8; color: var(--text-secondary);">
+            <li>Upgrade to a capacitive soil moisture sensor for better corrosion resistance.</li>
+            <li>Add ESP8266/ESP32 Wi-Fi telemetry for live mobile/web dashboards.</li>
+            <li>Integrate a relay-driven water pump with hysteresis to automate irrigation safely.</li>
+          </ul>
+        </article>
+
+        <p style="text-align: center; margin-top: 16px;">
+          <a href="../docs/smart-agriculture-soil-moisture.md" class="btn btn-gold btn-sm" download="Smart-Agriculture-Soil-Moisture-Docs.md">Download Markdown Docs</a>
+          <a href="../team/hasham-asim.html#projects" class="btn btn-sm" style="border: 1px solid var(--border-strong); color: var(--text-primary); margin-left: 8px;">← Back to Portfolio</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("theme-toggle")?.addEventListener("click", function () {
+      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("st-theme", next); } catch (e) {}
+    });
+  </script>
+</body>
+</html>
