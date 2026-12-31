@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap");
+
 /* ==========================================================================
    SIDDIQUE TRADERS — UNIFIED SITE THEME (Dusk Sky · Deep Violet · Orange)
    Matches Hasham Asim's Portfolio design system across every page.
@@ -1016,5 +1018,73 @@ button,
   .brand-logo {
     width: auto;
     height: 36px;
+  }
+}
+
+/* ==========================================================================
+   DESIGNED COMPANY WORDMARK — CINZEL SCULPTED SERIF (ALL PAGES)
+   Harmonizes with the gold & metallic-blue Siddique Traders emblem
+   ========================================================================== */
+
+.brand-text {
+  border-left: 1.5px solid rgba(212, 162, 66, 0.72);
+  padding-left: 12px;
+  gap: 2px;
+}
+
+.brand-name {
+  font-family: "Cinzel", var(--font-serif), Georgia, serif !important;
+  font-weight: 700;
+  font-size: 1.24rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  line-height: 1.08;
+  color: #141a33;
+  background: linear-gradient(120deg, #101933 0%, #2f355f 58%, #9b6a16 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-theme="dark"] .brand-name,
+.site-footer .brand-name {
+  color: #f7d98c;
+  background: linear-gradient(120deg, #fff6dc 0%, #f3c45f 48%, #ff9c6e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 6px rgba(0, 0, 0, 0.32));
+}
+
+.brand-sub {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9b6a16;
+}
+
+[data-theme="dark"] .brand-sub,
+.site-footer .brand-sub {
+  color: #e2e5f8;
+}
+
+@media (max-width: 767px) {
+  .brand-name {
+    font-size: 0.96rem;
+    letter-spacing: 0.045em;
+  }
+
+  .brand-sub {
+    font-size: 0.54rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-name {
+    font-size: 0.86rem;
+    letter-spacing: 0.03em;
   }
 }
