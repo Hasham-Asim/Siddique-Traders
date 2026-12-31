@@ -1,0 +1,268 @@
+/* ==========================================================================
+   HASHAM ASIM — 9 POLISHED MICRO-INTERACTIONS
+   1. Search Expand       4. Toggle Squash      7. Velocity Tilt
+   2. Skeleton Handoff    5. Origin-Aware Menu  8. Hold to Confirm
+   3. Tab Pill Guide      6. Magnetic Button    9. Button to Progress
+   ========================================================================== */
+
+/* --- 1. Search Expand --- */
+.ha-search-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--ha-space-16, 16px);
+}
+
+.ha-search-expand {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: width 0.36s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+}
+
+.ha-search-expand.is-open,
+.ha-search-expand:focus-within {
+  width: min(360px, 100%);
+  border-color: var(--ha-accent-orange, var(--gold));
+  box-shadow: 0 10px 26px rgba(27, 17, 54, 0.14);
+}
+
+.ha-search-trigger {
+  flex: 0 0 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.ha-search-trigger svg {
+  width: 19px;
+  height: 19px;
+}
+
+.ha-search-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--ha-font-body, var(--font-sans));
+  font-size: 0.94rem;
+  padding-right: 16px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease 0.08s;
+}
+
+.ha-search-expand.is-open .ha-search-input,
+.ha-search-expand:focus-within .ha-search-input {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* --- 2. Skeleton Handoff --- */
+.ha-skeleton-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+  transition: opacity 0.28s ease;
+}
+
+@media (min-width: 720px) {
+  .ha-skeleton-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .ha-skeleton-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ha-skeleton-card {
+  height: 310px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: linear-gradient(
+    90deg,
+    var(--bg-surface-alt) 25%,
+    rgba(255, 255, 255, 0.35) 50%,
+    var(--bg-surface-alt) 75%
+  );
+  background-size: 220% 100%;
+  animation: ha-shimmer 1.15s infinite linear;
+}
+
+@keyframes ha-shimmer {
+  0% { background-position: 180% 0; }
+  100% { background-position: -40% 0; }
+}
+
+.ha-handoff-fade {
+  animation: ha-fade-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes ha-fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- 3. Tab Pill Guide --- */
+.ha-filter-bar,
+.ha-certs-filter-bar {
+  position: relative;
+}
+
+.ha-tab-pill-guide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 0;
+  width: 0;
+  border-radius: 999px;
+  background: var(--ha-deep-violet, var(--bg-navy));
+  box-shadow: 0 6px 18px rgba(27, 17, 54, 0.24);
+  pointer-events: none;
+  z-index: 0;
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    width 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.2s ease;
+}
+
+.ha-filter-bar.has-pill-guide .ha-filter-btn,
+.ha-certs-filter-bar.has-pill-guide .ha-filter-btn {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+.ha-filter-bar.has-pill-guide .ha-filter-btn.is-active,
+.ha-certs-filter-bar.has-pill-guide .ha-filter-btn.is-active {
+  background: transparent;
+  color: #ffffff;
+  border-color: transparent;
+}
+
+/* --- 4. Toggle Squash --- */
+@keyframes ha-squash {
+  0% { transform: scale(1, 1); }
+  28% { transform: scale(1.22, 0.78); }
+  56% { transform: scale(0.86, 1.16); }
+  82% { transform: scale(1.06, 0.94); }
+  100% { transform: scale(1, 1); }
+}
+
+.theme-toggle.is-squashing {
+  animation: ha-squash 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* --- 5. Origin-Aware Menu & Modal --- */
+.mobile-drawer {
+  transform-origin: top right;
+  animation: ha-origin-pop 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ha-modal:not([hidden]) .ha-modal-dialog {
+  animation: ha-origin-pop 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes ha-origin-pop {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* --- 6. Magnetic Button --- */
+.ha-magnetic {
+  will-change: transform;
+}
+
+/* --- 7. Velocity Tilt --- */
+.ha-tilt-card {
+  will-change: transform;
+  transform-style: preserve-3d;
+}
+
+/* --- 8. Hold to Confirm --- */
+.ha-hold-btn {
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.ha-hold-btn .ha-hold-fill {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.28);
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+  transition: transform 0.12s linear;
+}
+
+.ha-hold-btn.is-holding .ha-hold-fill {
+  transition: transform 0.75s linear;
+  transform: scaleX(1);
+}
+
+.ha-hold-btn span.ha-hold-label {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- 9. Button to Progress --- */
+.ha-progress-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.ha-progress-btn .ha-btn-progress-bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: #ffffff;
+  transform-origin: left center;
+  transform: scaleX(0);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ha-progress-btn.is-progressing .ha-btn-progress-bar {
+  opacity: 0.95;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ha-skeleton-card,
+  .ha-handoff-fade,
+  .theme-toggle.is-squashing,
+  .mobile-drawer,
+  .ha-modal:not([hidden]) .ha-modal-dialog {
+    animation: none !important;
+  }
+  .ha-search-expand,
+  .ha-tab-pill-guide,
+  .ha-hold-btn .ha-hold-fill,
+  .ha-progress-btn .ha-btn-progress-bar {
+    transition: none !important;
+  }
+}
