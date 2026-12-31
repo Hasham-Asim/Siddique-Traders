@@ -948,14 +948,14 @@ button,
 .hero::before {
   content: "";
   position: absolute;
-  inset: -16px;
+  inset: -6px;
   background-image: url("../images/hero-banner-blur.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: blur(5px);
-  transform: scale(1.05);
-  opacity: 0.55;
+  filter: blur(1.5px);
+  transform: scale(1.02);
+  opacity: 0.92;
   z-index: 0;
   pointer-events: none;
 }
@@ -965,8 +965,8 @@ button,
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 78% 36%, rgba(255, 107, 43, 0.2), transparent 50%),
-    linear-gradient(155deg, rgba(18, 12, 40, 0.78) 0%, rgba(27, 17, 54, 0.62) 55%, rgba(47, 53, 95, 0.7) 100%);
+    linear-gradient(95deg, rgba(18, 12, 40, 0.68) 0%, rgba(27, 17, 54, 0.42) 52%, rgba(27, 17, 54, 0.24) 100%),
+    linear-gradient(180deg, rgba(18, 12, 40, 0.28) 0%, rgba(18, 12, 40, 0.48) 100%);
   z-index: 1;
   pointer-events: none;
 }
