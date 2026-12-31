@@ -147,7 +147,9 @@
 .ha-certs-filter-bar.has-pill-guide .ha-filter-btn {
   position: relative;
   z-index: 1;
-  background: transparent;
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
 }
 
 .ha-filter-bar.has-pill-guide .ha-filter-btn.is-active,
