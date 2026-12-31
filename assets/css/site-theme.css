@@ -157,6 +157,79 @@ textarea::placeholder {
   color: var(--text-muted);
 }
 
+/* Ensure section headings, subtitles, and labels are always crisp in both themes */
+.section-eyebrow {
+  color: var(--gold-dark);
+}
+
+[data-theme="dark"] .section-eyebrow {
+  color: var(--gold-light);
+}
+
+.ha-filter-btn,
+.ha-pending-label {
+  color: var(--text-primary);
+}
+
+.ha-filter-bar.has-pill-guide .ha-filter-btn:not(.is-active),
+.ha-certs-filter-bar.has-pill-guide .ha-filter-btn:not(.is-active) {
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+}
+
+.ha-filter-bar.has-pill-guide .ha-filter-btn.is-active,
+.ha-certs-filter-bar.has-pill-guide .ha-filter-btn.is-active {
+  color: #ffffff;
+}
+
+.section-subtitle,
+.ir-exp-bullets li,
+.ha-exp-bullets li,
+.ha-project-body p,
+.ha-edu-card p,
+.ha-achievement-card p,
+.ha-about-story p,
+.ha-cert-meta,
+.ha-showcase-desc,
+.ha-showcase-meta,
+.ha-skill-note,
+.ha-missing-note {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .ha-pending-label {
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .ha-chip,
+[data-theme="dark"] .ha-exp-period {
+  color: var(--text-primary);
+  background: var(--bg-surface-alt);
+  border-color: var(--border-strong);
+}
+
+[data-theme="dark"] .site-header {
+  background: var(--header-bg);
+}
+
+[data-theme="dark"] .brand-name,
+[data-theme="dark"] .nav-link,
+[data-theme="dark"] .mobile-nav-link,
+[data-theme="dark"] .section-title,
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4 {
+  color: #f8f9ff;
+}
+
+[data-theme="dark"] .section-subtitle,
+[data-theme="dark"] p,
+[data-theme="dark"] .brand-sub {
+  color: #e2e5f8;
+}
+
 /* Dark theme cards */
 [data-theme="dark"] .leader-card,
 [data-theme="dark"] .service-card,
