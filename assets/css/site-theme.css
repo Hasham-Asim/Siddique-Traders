@@ -935,3 +935,47 @@ button,
     display: none;
   }
 }
+
+/* ==========================================================================
+   FRONT PAGE HERO — BLURRED SUNSET PORT BANNER BACKGROUND
+   ========================================================================== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  background-image: url("../images/hero-banner-blur.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(5px);
+  transform: scale(1.05);
+  opacity: 0.55;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 78% 36%, rgba(255, 107, 43, 0.2), transparent 50%),
+    linear-gradient(155deg, rgba(18, 12, 40, 0.78) 0%, rgba(27, 17, 54, 0.62) 55%, rgba(47, 53, 95, 0.7) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 3;
+}
+
+.hero > .st-scene-type {
+  z-index: 2;
+}
