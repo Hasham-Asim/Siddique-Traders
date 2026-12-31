@@ -1,0 +1,76 @@
+/* ==========================================================================
+   SIDDIQUE TRADERS — UNIFIED SITE THEME (Dusk Sky · Deep Violet · Orange)
+   Matches Hasham Asim's Portfolio design system across every page.
+   Guarantees high-contrast readable text in BOTH light and dark themes.
+   ========================================================================== */
+
+:root {
+  /* 60-30-10 Brand Tokens */
+  --st-dusk-sky: #2f355f;
+  --st-deep-violet: #1b1136;
+  --st-accent-orange: #ff6b2b;
+  --st-accent-orange-hover: #e55a1f;
+
+  /* 8px Spacing Scale */
+  --st-space-8: 8px;
+  --st-space-16: 16px;
+  --st-space-24: 24px;
+  --st-space-32: 32px;
+  --st-space-48: 48px;
+
+  /* High-Contrast LIGHT Theme Overrides */
+  --bg-page: #f2f4fa;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #e8ecf6;
+  --bg-navy: #2f355f;
+  --bg-navy-deep: #1b1136;
+  --bg-navy-soft: #3c4375;
+
+  --text-primary: #17122b;
+  --text-secondary: #343052;
+  --text-muted: #524d73;
+  --text-on-navy: #ffffff;
+  --text-on-navy-muted: #e3e6f7;
+
+  --gold: #ff6b2b;
+  --gold-light: #ff9c6e;
+  --gold-dark: #c9470f;
+  --gold-tint: rgba(255, 107, 43, 0.12);
+
+  --memorial-bg: #f6f4fb;
+  --memorial-border: rgba(47, 53, 95, 0.35);
+  --memorial-inner: rgba(255, 107, 43, 0.22);
+
+  --border-subtle: rgba(27, 17, 54, 0.12);
+  --border-strong: rgba(27, 17, 54, 0.24);
+  --header-bg: rgba(242, 244, 250, 0.94);
+}
+
+[data-theme="dark"] {
+  /* High-Contrast DARK Theme Overrides */
+  --bg-page: #110d24;
+  --bg-surface: #1b1438;
+  --bg-surface-alt: #241c4a;
+  --bg-navy: #2f355f;
+  --bg-navy-deep: #0c081c;
+  --bg-navy-soft: #3a4070;
+
+  --text-primary: #f8f9ff;
+  --text-secondary: #e2e5f8;
+  --text-muted: #b9bfe0;
+  --text-on-navy: #ffffff;
+  --text-on-navy-muted: #e2e5f8;
+
+  --gold: #ff7c43;
+  --gold-light: #ffb08c;
+  --gold-dark: #e55a1f;
+  --gold-tint: rgba(255, 124, 67, 0.16);
+
+  --memorial-bg: linear-gradient(145deg, #211945 0%, #140e2e 100%);
+  --memorial-border: rgba(255, 156, 110, 0.42);
+  --memorial-inner: rgba(255, 124, 67, 0.22);
+
+  --border-subtle: rgba(226, 229, 248, 0.14);
+  --border-strong: rgba(226, 229, 248, 0.28);
+  --header-bg: rgba(17, 13, 36, 0.94);
+}
