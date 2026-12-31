@@ -15,8 +15,8 @@ window.SIDDIQUE_CONTENT = {
   company: {
     name: "Siddique Traders",
     tagline: "Built on Trust, Integrity & Legacy",
-    logoSrc: "assets/images/logo-mark.svg", // Light-mode shield emblem (Concept C)
-    logoReversedSrc: "assets/images/logo-reversed.svg", // Dark-mode & footer reversed emblem (Concept E)
+    logoSrc: "assets/images/logo-mark-icon.png", // Official Siddique Traders mark
+    logoReversedSrc: "assets/images/logo-mark-icon.png", // Dark-mode & footer mark
     logoAlt: "Siddique Traders emblem",
     copyright: "© 2026 Siddique Traders. All rights reserved."
   },
