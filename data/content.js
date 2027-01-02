@@ -492,6 +492,7 @@ window.SIDDIQUE_CONTENT = {
         highlights: [
           "BS Artificial Intelligence undergraduate at FAST-NUCES, Chiniot-Faisalabad (2025–2029)",
           "Python & C++ Programming Internships at CodeAlpha (2026)",
+          "OPSWAT Cybersecurity Fundamentals Associate (OCFA) & ICIP Certified",
           "Silver Award, American Mathematics Olympiad 2022 & practical AI/ML/IoT projects",
           "Kukkiwon 1st Dan Taekwondo Black Belt (14 Aug 2023) & Beacon Blaze 2024 Cricket Winner"
         ],
