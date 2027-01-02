@@ -58,6 +58,18 @@ window.HASHAM_CERTIFICATIONS = {
       category: "ai-ml"
     },
     {
+      title: "OPSWAT Cybersecurity Fundamentals Associate (OCFA)",
+      organization: "OPSWAT Academy",
+      orgMonogram: "OP",
+      issueDate: "January 3, 2027 (Expires Jan 2, 2028)",
+      credentialId: "FlX6BPDA0A",
+      credentialUrl: "https://learn.opswatacademy.com/certificate/FlX6BPDA0A",
+      certificateFile: "../assets/images/certificates/opswat-ocfa-hasham.jpg",
+      thumbnail: "../assets/images/certificates/opswat-ocfa-hasham.jpg",
+      skills: ["Cybersecurity", "Cybersecurity Fundamentals", "1.25 CPE Credits"],
+      category: "cybersecurity"
+    },
+    {
       title: "Introduction to Critical Infrastructure Protection (ICIP)",
       organization: "OPSWAT Academy",
       orgMonogram: "OP",
