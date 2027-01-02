@@ -526,6 +526,11 @@ window.SIDDIQUE_CONTENT = {
             description: "Arduino-based soil moisture monitoring system designed to observe moisture levels for smarter agricultural watering."
           },
           {
+            category: "C++ / WebAssembly / Android",
+            title: "Chess Engine",
+            description: "C++ OOP chess engine with move undo, compiled to WebAssembly for the React + TypeScript live web app and native Android NDK/JNI offline APK (v1.1.0)."
+          },
+          {
             category: "C++",
             title: "Quiz Master",
             description: "Console-based C++ quiz application applying object-oriented programming, user interaction, and score tracking."
